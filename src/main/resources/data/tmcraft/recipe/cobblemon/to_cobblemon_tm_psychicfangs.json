@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "tmcraft:tm_psychicfangs"
+        }
+    ],
+    "result": {
+        "id": "cobblemon:technical_machine",
+        "components": {
+            "cobblemon:tm_move": {
+                "move": "psychicfangs"
+            }
+        }
+    }
+}

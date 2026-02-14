@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "tmcraft:tm_bubble"
+        }
+    ],
+    "result": {
+        "id": "cobblemon:technical_machine",
+        "components": {
+            "cobblemon:tm_move": {
+                "move": "bubble"
+            }
+        }
+    }
+}

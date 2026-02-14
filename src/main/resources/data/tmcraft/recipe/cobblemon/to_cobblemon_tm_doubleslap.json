@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "tmcraft:tm_doubleslap"
+        }
+    ],
+    "result": {
+        "id": "cobblemon:technical_machine",
+        "components": {
+            "cobblemon:tm_move": {
+                "move": "doubleslap"
+            }
+        }
+    }
+}
