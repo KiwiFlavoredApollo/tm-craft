@@ -4,6 +4,8 @@ import kiwiapollo.tmcraft.block.ModBlock;
 import kiwiapollo.tmcraft.gamerule.ModGameRule;
 import kiwiapollo.tmcraft.item.eggmove.EggMoveItemGroup;
 import kiwiapollo.tmcraft.item.eggmove.EggMoveItem;
+import kiwiapollo.tmcraft.item.legacymove.LegacyMoveItem;
+import kiwiapollo.tmcraft.item.legacymove.LegacyMoveItemGroup;
 import kiwiapollo.tmcraft.item.misc.*;
 import kiwiapollo.tmcraft.item.moverecorder.MoveRecorderItem;
 import kiwiapollo.tmcraft.item.starmove.StarMoveItemGroup;
@@ -47,12 +49,14 @@ public class TMCraft implements ModInitializer {
 		TMMoveItem.initialize();
 		EggMoveItem.initialize();
 		TutorMoveItem.initialize();
+		LegacyMoveItem.initialize();
 		StarMoveItem.initialize();
 
 		MiscItemGroup.initialize();
 		TMMoveItemGroup.initialize();
 		EggMoveItemGroup.initialize();
 		TutorMoveItemGroup.initialize();
+		LegacyMoveItemGroup.initialize();
 		StarMoveItemGroup.initialize();
 	}
 }
