@@ -243,6 +243,13 @@ public abstract class MoveTeachingItem extends Item implements ElementalTypeItem
                 .contains(move);
     }
 
+    protected boolean isLearnedBySpecial(Pokemon pokemon) {
+        return pokemon.getForm().getMoves()
+                .getSpecialMoves().stream()
+                .map(MoveTemplate::getName).toList()
+                .contains(move);
+    }
+
     private boolean isPokemonOwnedByPlayer(PlayerEntity player, Pokemon pokemon) {
         return player.equals(pokemon.getOwnerPlayer());
     }

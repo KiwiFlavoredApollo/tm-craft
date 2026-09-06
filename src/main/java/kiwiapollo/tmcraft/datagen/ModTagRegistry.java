@@ -11,6 +11,7 @@ public class ModTagRegistry {
     public static final TagKey<Item> EGG_MOVES = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "egg_moves"));
     public static final TagKey<Item> TUTOR_MOVES = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "tutor_moves"));
     public static final TagKey<Item> LEGACY_MOVES = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "legacy_moves"));
+    public static final TagKey<Item> SPECIAL_MOVES = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "special_moves"));
     public static final TagKey<Item> STAR_MOVES = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "star_moves"));
 
     public static final TagKey<Item> BLANK_DISCS = TagKey.of(RegistryKeys.ITEM, Identifier.of(TMCraft.MOD_ID, "blank_discs"));

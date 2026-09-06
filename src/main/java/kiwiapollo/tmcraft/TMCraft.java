@@ -8,6 +8,8 @@ import kiwiapollo.tmcraft.item.legacymove.LegacyMoveItem;
 import kiwiapollo.tmcraft.item.legacymove.LegacyMoveItemGroup;
 import kiwiapollo.tmcraft.item.misc.*;
 import kiwiapollo.tmcraft.item.moverecorder.MoveRecorderItem;
+import kiwiapollo.tmcraft.item.specialmove.SpecialMoveItem;
+import kiwiapollo.tmcraft.item.specialmove.SpecialMoveItemGroup;
 import kiwiapollo.tmcraft.item.starmove.StarMoveItemGroup;
 import kiwiapollo.tmcraft.item.starmove.StarMoveItem;
 import kiwiapollo.tmcraft.item.tmmove.TMMoveItemGroup;
@@ -50,6 +52,7 @@ public class TMCraft implements ModInitializer {
 		EggMoveItem.initialize();
 		TutorMoveItem.initialize();
 		LegacyMoveItem.initialize();
+		SpecialMoveItem.initialize();
 		StarMoveItem.initialize();
 
 		MiscItemGroup.initialize();
@@ -57,6 +60,7 @@ public class TMCraft implements ModInitializer {
 		EggMoveItemGroup.initialize();
 		TutorMoveItemGroup.initialize();
 		LegacyMoveItemGroup.initialize();
+		SpecialMoveItemGroup.initialize();
 		StarMoveItemGroup.initialize();
 	}
 }
