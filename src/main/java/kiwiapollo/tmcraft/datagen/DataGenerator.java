@@ -1,6 +1,7 @@
 package kiwiapollo.tmcraft.datagen;
 
 import kiwiapollo.tmcraft.item.eggmove.EggMoveItem;
+import kiwiapollo.tmcraft.item.legacymove.LegacyMoveItem;
 import kiwiapollo.tmcraft.item.misc.BlankBookItem;
 import kiwiapollo.tmcraft.item.misc.BlankDiscItem;
 import kiwiapollo.tmcraft.item.misc.BlankEggItem;
@@ -33,8 +34,11 @@ public class DataGenerator implements DataGeneratorEntrypoint {
     }
 
     private static class RecipeProvider extends FabricRecipeProvider {
-        public RecipeProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> registriesFuture) {
-            super(output, registriesFuture);
+        private final CompletableFuture<RegistryWrapper.WrapperLookup> lookup;
+
+        public RecipeProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> lookup) {
+            super(output, lookup);
+            this.lookup = lookup;
         }
 
         @Override
@@ -50,6 +54,7 @@ public class DataGenerator implements DataGeneratorEntrypoint {
             new SmithingTemplateRecipeGenerator().generate(exporter);
             new MoveTutorTableRecipeGenerator().generate(exporter);
             new PokemonBreederTableRecipeGenerator().generate(exporter);
+            new LegacyMoveItemRecipeGenerator(output, lookup).generate(exporter);
         }
     }
 
@@ -63,6 +68,7 @@ public class DataGenerator implements DataGeneratorEntrypoint {
             TMMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.TM_MOVES)::add);
             EggMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.EGG_MOVES)::add);
             TutorMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.TUTOR_MOVES)::add);
+            LegacyMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.LEGACY_MOVES)::add);
             StarMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.STAR_MOVES)::add);
 
             BlankDiscItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.BLANK_DISCS)::add);

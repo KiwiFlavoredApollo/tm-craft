@@ -3,6 +3,7 @@
     "item_group.tmcraft.tm_move": "TM Move",
     "item_group.tmcraft.egg_move": "Egg Move",
     "item_group.tmcraft.tutor_move": "Tutor Move",
+    "item_group.tmcraft.legacy_move": "Legacy Move",
     "item_group.tmcraft.star_move": "Star Move",
 
     "tag.item.tmcraft.blank_discs": "Blank Discs",
@@ -74,5 +75,6 @@
     "item.tmcraft.tm_move_item": "TM-%1$d: %2$s",
     "item.tmcraft.egg_move_item": "EGG-%1$d: %2$s",
     "item.tmcraft.tutor_move_item": "TUTOR-%1$d: %2$s",
+    "item.tmcraft.legacy_move_item": "LEGACY-%1$d: %2$s",
     "item.tmcraft.star_move_item": "STAR-%1$d: %2$s"
 }

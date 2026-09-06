@@ -3,6 +3,7 @@
     "item_group.tmcraft.tm_move": "Capacités Techniques",
     "item_group.tmcraft.egg_move": "Capacités Œufs",
     "item_group.tmcraft.tutor_move": "Donneur de Capacités",
+    "item_group.tmcraft.legacy_move": "Capacités Héritées",
     "item_group.tmcraft.star_move": "Capacités Étoiles",
 
     "tag.item.tmcraft.blank_discs": "Disque Vierge",
@@ -74,5 +75,6 @@
     "item.tmcraft.tm_move_item": "CT-%1$d: %2$s",
     "item.tmcraft.egg_move_item": "ŒUF-%1$d: %2$s",
     "item.tmcraft.tutor_move_item": "DONNEUR-%1$d: %2$s",
+    "item.tmcraft.legacy_move_item": "HÉRITAGE-%1$d: %2$s",
     "item.tmcraft.star_move_item": "ÉTOILE-%1$d: %2$s"
 }
