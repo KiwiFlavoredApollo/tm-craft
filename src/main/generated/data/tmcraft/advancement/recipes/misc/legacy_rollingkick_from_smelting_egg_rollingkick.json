@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_rollingkick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_rollingkick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_rollingkick_from_smelting_egg_rollingkick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_rollingkick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_rollingkick_from_smelting_egg_rollingkick"
+    ]
+  }
+}

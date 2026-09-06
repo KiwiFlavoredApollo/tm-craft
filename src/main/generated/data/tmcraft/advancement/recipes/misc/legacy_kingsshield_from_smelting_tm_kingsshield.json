@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_kingsshield_from_smelting_tm_kingsshield"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_kingsshield": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_kingsshield"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_kingsshield"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_kingsshield_from_smelting_tm_kingsshield"
+    ]
+  }
+}

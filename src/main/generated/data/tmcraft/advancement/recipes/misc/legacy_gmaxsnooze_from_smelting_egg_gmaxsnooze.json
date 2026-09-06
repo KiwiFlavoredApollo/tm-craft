@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxsnooze": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxsnooze"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxsnooze_from_smelting_egg_gmaxsnooze"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxsnooze"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxsnooze_from_smelting_egg_gmaxsnooze"
+    ]
+  }
+}

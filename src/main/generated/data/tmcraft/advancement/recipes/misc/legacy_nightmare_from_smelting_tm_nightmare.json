@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_nightmare_from_smelting_tm_nightmare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_nightmare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_nightmare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_nightmare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_nightmare_from_smelting_tm_nightmare"
+    ]
+  }
+}

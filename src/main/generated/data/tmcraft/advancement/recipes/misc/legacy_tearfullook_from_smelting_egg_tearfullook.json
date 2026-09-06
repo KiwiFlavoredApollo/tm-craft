@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_tearfullook": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_tearfullook"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_tearfullook_from_smelting_egg_tearfullook"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_tearfullook"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_tearfullook_from_smelting_egg_tearfullook"
+    ]
+  }
+}

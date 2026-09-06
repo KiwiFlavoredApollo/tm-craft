@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_volttackle_from_smelting_tm_volttackle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_volttackle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_volttackle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_volttackle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_volttackle_from_smelting_tm_volttackle"
+    ]
+  }
+}

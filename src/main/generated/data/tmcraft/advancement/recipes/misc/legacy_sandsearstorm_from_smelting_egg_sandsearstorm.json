@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_sandsearstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_sandsearstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sandsearstorm_from_smelting_egg_sandsearstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_sandsearstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sandsearstorm_from_smelting_egg_sandsearstorm"
+    ]
+  }
+}

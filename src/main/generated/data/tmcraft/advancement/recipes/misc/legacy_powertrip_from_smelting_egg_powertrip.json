@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_powertrip": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_powertrip"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_powertrip_from_smelting_egg_powertrip"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_powertrip"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_powertrip_from_smelting_egg_powertrip"
+    ]
+  }
+}

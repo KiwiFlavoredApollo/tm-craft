@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.0,
+  "group": "legacy",
+  "ingredient": {
+    "item": "tmcraft:tm_reversal"
+  },
+  "result": {
+    "id": "tmcraft:legacy_reversal"
+  }
+}

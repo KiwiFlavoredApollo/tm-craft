@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_finalgambit_from_smelting_tutor_finalgambit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_finalgambit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_finalgambit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_finalgambit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_finalgambit_from_smelting_tutor_finalgambit"
+    ]
+  }
+}

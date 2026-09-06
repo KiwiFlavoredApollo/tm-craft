@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_naturepower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_naturepower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_naturepower_from_smelting_egg_naturepower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_naturepower"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_naturepower_from_smelting_egg_naturepower"
+    ]
+  }
+}

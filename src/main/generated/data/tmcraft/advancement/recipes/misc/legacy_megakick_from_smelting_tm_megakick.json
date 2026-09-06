@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_megakick_from_smelting_tm_megakick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_megakick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_megakick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_megakick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_megakick_from_smelting_tm_megakick"
+    ]
+  }
+}

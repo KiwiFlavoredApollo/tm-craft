@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_blazingtorque_from_smelting_tutor_blazingtorque"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_blazingtorque": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_blazingtorque"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_blazingtorque"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_blazingtorque_from_smelting_tutor_blazingtorque"
+    ]
+  }
+}

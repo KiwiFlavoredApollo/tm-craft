@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_icepunch_from_smelting_tm_icepunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_icepunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_icepunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_icepunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_icepunch_from_smelting_tm_icepunch"
+    ]
+  }
+}

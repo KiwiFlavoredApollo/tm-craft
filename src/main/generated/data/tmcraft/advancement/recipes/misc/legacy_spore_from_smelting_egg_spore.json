@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_spore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_spore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spore_from_smelting_egg_spore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_spore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spore_from_smelting_egg_spore"
+    ]
+  }
+}

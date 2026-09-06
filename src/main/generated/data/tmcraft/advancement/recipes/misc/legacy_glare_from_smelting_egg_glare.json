@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_glare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_glare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_glare_from_smelting_egg_glare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_glare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_glare_from_smelting_egg_glare"
+    ]
+  }
+}

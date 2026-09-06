@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_smackdown": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_smackdown"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_smackdown_from_smelting_egg_smackdown"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_smackdown"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_smackdown_from_smelting_egg_smackdown"
+    ]
+  }
+}

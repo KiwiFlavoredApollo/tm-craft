@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_signalbeam_from_smelting_tm_signalbeam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_signalbeam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_signalbeam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_signalbeam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_signalbeam_from_smelting_tm_signalbeam"
+    ]
+  }
+}

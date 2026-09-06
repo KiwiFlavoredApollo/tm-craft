@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_featherdance_from_smelting_tm_featherdance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_featherdance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_featherdance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_featherdance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_featherdance_from_smelting_tm_featherdance"
+    ]
+  }
+}

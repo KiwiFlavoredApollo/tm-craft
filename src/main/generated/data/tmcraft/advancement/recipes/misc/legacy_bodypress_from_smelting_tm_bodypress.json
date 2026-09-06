@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bodypress_from_smelting_tm_bodypress"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_bodypress": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_bodypress"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_bodypress"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bodypress_from_smelting_tm_bodypress"
+    ]
+  }
+}

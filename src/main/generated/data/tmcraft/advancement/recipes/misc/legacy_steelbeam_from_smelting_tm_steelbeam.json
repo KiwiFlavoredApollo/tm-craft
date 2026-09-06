@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_steelbeam_from_smelting_tm_steelbeam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_steelbeam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_steelbeam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_steelbeam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_steelbeam_from_smelting_tm_steelbeam"
+    ]
+  }
+}

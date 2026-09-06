@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_stoneaxe_from_smelting_tutor_stoneaxe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_stoneaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_stoneaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_stoneaxe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_stoneaxe_from_smelting_tutor_stoneaxe"
+    ]
+  }
+}

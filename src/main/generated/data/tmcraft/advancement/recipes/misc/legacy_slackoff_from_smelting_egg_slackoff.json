@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_slackoff": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_slackoff"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_slackoff_from_smelting_egg_slackoff"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_slackoff"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_slackoff_from_smelting_egg_slackoff"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxresonance_from_smelting_tutor_gmaxresonance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_gmaxresonance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_gmaxresonance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_gmaxresonance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxresonance_from_smelting_tutor_gmaxresonance"
+    ]
+  }
+}

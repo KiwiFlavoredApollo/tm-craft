@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_drainingkiss": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_drainingkiss"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_drainingkiss_from_smelting_egg_drainingkiss"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_drainingkiss"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_drainingkiss_from_smelting_egg_drainingkiss"
+    ]
+  }
+}

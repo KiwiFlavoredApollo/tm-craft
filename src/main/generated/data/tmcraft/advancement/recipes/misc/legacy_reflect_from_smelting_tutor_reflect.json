@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_reflect_from_smelting_tutor_reflect"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_reflect": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_reflect"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_reflect"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_reflect_from_smelting_tutor_reflect"
+    ]
+  }
+}

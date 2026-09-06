@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxfinale_from_smelting_tm_gmaxfinale"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_gmaxfinale": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_gmaxfinale"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_gmaxfinale"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxfinale_from_smelting_tm_gmaxfinale"
+    ]
+  }
+}

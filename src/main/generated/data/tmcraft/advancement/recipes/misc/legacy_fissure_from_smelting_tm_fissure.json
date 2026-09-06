@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_fissure_from_smelting_tm_fissure"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_fissure": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_fissure"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_fissure"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_fissure_from_smelting_tm_fissure"
+    ]
+  }
+}

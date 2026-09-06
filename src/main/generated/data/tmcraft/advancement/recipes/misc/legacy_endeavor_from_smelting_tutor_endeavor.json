@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_endeavor_from_smelting_tutor_endeavor"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_endeavor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_endeavor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_endeavor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_endeavor_from_smelting_tutor_endeavor"
+    ]
+  }
+}

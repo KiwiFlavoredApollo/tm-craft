@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_defendorder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_defendorder"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_defendorder_from_smelting_egg_defendorder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_defendorder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_defendorder_from_smelting_egg_defendorder"
+    ]
+  }
+}

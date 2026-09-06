@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_glitzyglow_from_smelting_tm_glitzyglow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_glitzyglow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_glitzyglow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_glitzyglow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_glitzyglow_from_smelting_tm_glitzyglow"
+    ]
+  }
+}

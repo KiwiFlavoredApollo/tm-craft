@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_retaliate_from_smelting_tm_retaliate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_retaliate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_retaliate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_retaliate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_retaliate_from_smelting_tm_retaliate"
+    ]
+  }
+}

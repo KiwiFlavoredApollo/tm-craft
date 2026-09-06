@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_hydrovortex": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_hydrovortex"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hydrovortex_from_smelting_egg_hydrovortex"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_hydrovortex"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hydrovortex_from_smelting_egg_hydrovortex"
+    ]
+  }
+}

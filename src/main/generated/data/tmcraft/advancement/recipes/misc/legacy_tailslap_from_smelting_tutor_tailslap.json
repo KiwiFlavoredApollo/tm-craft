@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_tailslap_from_smelting_tutor_tailslap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_tailslap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_tailslap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_tailslap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_tailslap_from_smelting_tutor_tailslap"
+    ]
+  }
+}

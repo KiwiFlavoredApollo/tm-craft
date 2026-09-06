@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_fellstinger": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_fellstinger"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_fellstinger_from_smelting_egg_fellstinger"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_fellstinger"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_fellstinger_from_smelting_egg_fellstinger"
+    ]
+  }
+}

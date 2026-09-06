@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_freezingglare_from_smelting_tutor_freezingglare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_freezingglare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_freezingglare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_freezingglare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_freezingglare_from_smelting_tutor_freezingglare"
+    ]
+  }
+}

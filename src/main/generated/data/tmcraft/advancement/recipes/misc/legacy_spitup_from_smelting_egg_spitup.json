@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_spitup": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_spitup"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spitup_from_smelting_egg_spitup"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_spitup"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spitup_from_smelting_egg_spitup"
+    ]
+  }
+}

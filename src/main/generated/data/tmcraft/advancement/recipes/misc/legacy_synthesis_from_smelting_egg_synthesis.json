@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_synthesis": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_synthesis"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_synthesis_from_smelting_egg_synthesis"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_synthesis"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_synthesis_from_smelting_egg_synthesis"
+    ]
+  }
+}

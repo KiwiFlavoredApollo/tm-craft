@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_irontail_from_smelting_tm_irontail"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_irontail": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_irontail"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_irontail"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_irontail_from_smelting_tm_irontail"
+    ]
+  }
+}

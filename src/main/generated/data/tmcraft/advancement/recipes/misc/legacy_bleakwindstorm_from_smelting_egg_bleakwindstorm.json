@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_bleakwindstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_bleakwindstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bleakwindstorm_from_smelting_egg_bleakwindstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_bleakwindstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bleakwindstorm_from_smelting_egg_bleakwindstorm"
+    ]
+  }
+}

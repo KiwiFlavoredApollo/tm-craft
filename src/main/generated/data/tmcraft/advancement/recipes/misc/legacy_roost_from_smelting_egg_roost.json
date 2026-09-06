@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_roost": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_roost"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_roost_from_smelting_egg_roost"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_roost"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_roost_from_smelting_egg_roost"
+    ]
+  }
+}

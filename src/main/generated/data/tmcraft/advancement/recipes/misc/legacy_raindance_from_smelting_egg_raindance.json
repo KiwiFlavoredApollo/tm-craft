@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_raindance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_raindance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_raindance_from_smelting_egg_raindance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_raindance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_raindance_from_smelting_egg_raindance"
+    ]
+  }
+}

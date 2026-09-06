@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_voltswitch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_voltswitch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_voltswitch_from_smelting_egg_voltswitch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_voltswitch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_voltswitch_from_smelting_egg_voltswitch"
+    ]
+  }
+}

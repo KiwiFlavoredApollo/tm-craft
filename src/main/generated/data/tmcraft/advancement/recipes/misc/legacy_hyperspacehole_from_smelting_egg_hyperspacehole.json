@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_hyperspacehole": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_hyperspacehole"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hyperspacehole_from_smelting_egg_hyperspacehole"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_hyperspacehole"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hyperspacehole_from_smelting_egg_hyperspacehole"
+    ]
+  }
+}

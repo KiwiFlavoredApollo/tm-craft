@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_aquatail_from_smelting_tm_aquatail"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_aquatail": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_aquatail"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_aquatail"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_aquatail_from_smelting_tm_aquatail"
+    ]
+  }
+}

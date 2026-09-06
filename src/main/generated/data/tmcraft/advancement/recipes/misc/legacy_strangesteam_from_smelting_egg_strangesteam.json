@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_strangesteam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_strangesteam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_strangesteam_from_smelting_egg_strangesteam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_strangesteam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_strangesteam_from_smelting_egg_strangesteam"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_safeguard_from_smelting_tutor_safeguard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_safeguard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_safeguard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_safeguard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_safeguard_from_smelting_tutor_safeguard"
+    ]
+  }
+}

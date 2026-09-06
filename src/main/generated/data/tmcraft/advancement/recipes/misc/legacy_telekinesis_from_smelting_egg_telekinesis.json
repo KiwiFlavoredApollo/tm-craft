@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_telekinesis": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_telekinesis"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_telekinesis_from_smelting_egg_telekinesis"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_telekinesis"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_telekinesis_from_smelting_egg_telekinesis"
+    ]
+  }
+}

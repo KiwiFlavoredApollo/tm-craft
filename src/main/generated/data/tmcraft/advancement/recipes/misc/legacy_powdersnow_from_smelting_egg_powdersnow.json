@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_powdersnow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_powdersnow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_powdersnow_from_smelting_egg_powdersnow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_powdersnow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_powdersnow_from_smelting_egg_powdersnow"
+    ]
+  }
+}

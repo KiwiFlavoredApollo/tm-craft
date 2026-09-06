@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_maxknuckle_from_smelting_tutor_maxknuckle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_maxknuckle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_maxknuckle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_maxknuckle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_maxknuckle_from_smelting_tutor_maxknuckle"
+    ]
+  }
+}

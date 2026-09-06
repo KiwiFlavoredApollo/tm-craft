@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_chipaway": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_chipaway"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_chipaway_from_smelting_egg_chipaway"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_chipaway"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_chipaway_from_smelting_egg_chipaway"
+    ]
+  }
+}

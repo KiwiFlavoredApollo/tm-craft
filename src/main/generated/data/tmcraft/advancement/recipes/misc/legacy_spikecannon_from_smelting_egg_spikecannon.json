@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_spikecannon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_spikecannon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spikecannon_from_smelting_egg_spikecannon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_spikecannon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spikecannon_from_smelting_egg_spikecannon"
+    ]
+  }
+}

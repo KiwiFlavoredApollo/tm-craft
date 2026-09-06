@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flamewheel_from_smelting_tm_flamewheel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_flamewheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_flamewheel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_flamewheel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flamewheel_from_smelting_tm_flamewheel"
+    ]
+  }
+}

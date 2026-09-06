@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_confuseray": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_confuseray"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_confuseray_from_smelting_egg_confuseray"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_confuseray"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_confuseray_from_smelting_egg_confuseray"
+    ]
+  }
+}

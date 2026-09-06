@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_coil_from_smelting_tm_coil"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_coil": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_coil"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_coil"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_coil_from_smelting_tm_coil"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_psychicnoise": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_psychicnoise"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_psychicnoise_from_smelting_egg_psychicnoise"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_psychicnoise"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_psychicnoise_from_smelting_egg_psychicnoise"
+    ]
+  }
+}

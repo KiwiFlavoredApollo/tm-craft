@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_megahorn_from_smelting_tutor_megahorn"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_megahorn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_megahorn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_megahorn"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_megahorn_from_smelting_tutor_megahorn"
+    ]
+  }
+}

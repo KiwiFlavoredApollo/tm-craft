@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_switcheroo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_switcheroo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_switcheroo_from_smelting_egg_switcheroo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_switcheroo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_switcheroo_from_smelting_egg_switcheroo"
+    ]
+  }
+}

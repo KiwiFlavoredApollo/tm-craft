@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_brutalswing_from_smelting_tm_brutalswing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_brutalswing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_brutalswing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_brutalswing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_brutalswing_from_smelting_tm_brutalswing"
+    ]
+  }
+}

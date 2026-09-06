@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_ragingfury": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_ragingfury"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_ragingfury_from_smelting_egg_ragingfury"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_ragingfury"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_ragingfury_from_smelting_egg_ragingfury"
+    ]
+  }
+}

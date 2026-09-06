@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_skillswap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_skillswap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_skillswap_from_smelting_egg_skillswap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_skillswap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_skillswap_from_smelting_egg_skillswap"
+    ]
+  }
+}

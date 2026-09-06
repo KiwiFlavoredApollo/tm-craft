@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_photongeyser": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_photongeyser"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_photongeyser_from_smelting_egg_photongeyser"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_photongeyser"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_photongeyser_from_smelting_egg_photongeyser"
+    ]
+  }
+}

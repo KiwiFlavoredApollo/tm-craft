@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_wideguard_from_smelting_tm_wideguard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_wideguard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_wideguard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_wideguard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_wideguard_from_smelting_tm_wideguard"
+    ]
+  }
+}

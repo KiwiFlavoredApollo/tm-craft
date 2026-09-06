@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_diamondstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_diamondstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_diamondstorm_from_smelting_egg_diamondstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_diamondstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_diamondstorm_from_smelting_egg_diamondstorm"
+    ]
+  }
+}

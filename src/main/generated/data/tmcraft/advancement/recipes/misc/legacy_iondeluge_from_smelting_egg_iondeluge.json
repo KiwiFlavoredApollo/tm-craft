@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_iondeluge": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_iondeluge"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_iondeluge_from_smelting_egg_iondeluge"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_iondeluge"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_iondeluge_from_smelting_egg_iondeluge"
+    ]
+  }
+}

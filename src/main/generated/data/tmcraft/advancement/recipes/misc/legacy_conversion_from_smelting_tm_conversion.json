@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_conversion_from_smelting_tm_conversion"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_conversion": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_conversion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_conversion"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_conversion_from_smelting_tm_conversion"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_aquajet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_aquajet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_aquajet_from_smelting_egg_aquajet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_aquajet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_aquajet_from_smelting_egg_aquajet"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_snaptrap_from_smelting_tm_snaptrap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_snaptrap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_snaptrap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_snaptrap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_snaptrap_from_smelting_tm_snaptrap"
+    ]
+  }
+}

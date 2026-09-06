@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_moongeistbeam_from_smelting_tm_moongeistbeam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_moongeistbeam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_moongeistbeam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_moongeistbeam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_moongeistbeam_from_smelting_tm_moongeistbeam"
+    ]
+  }
+}

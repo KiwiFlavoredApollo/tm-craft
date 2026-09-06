@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_watershuriken": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_watershuriken"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_watershuriken_from_smelting_egg_watershuriken"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_watershuriken"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_watershuriken_from_smelting_egg_watershuriken"
+    ]
+  }
+}

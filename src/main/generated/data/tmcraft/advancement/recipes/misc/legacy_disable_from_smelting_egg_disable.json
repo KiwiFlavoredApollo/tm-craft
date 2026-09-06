@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_disable": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_disable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_disable_from_smelting_egg_disable"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_disable"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_disable_from_smelting_egg_disable"
+    ]
+  }
+}

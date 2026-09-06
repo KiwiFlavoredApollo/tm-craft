@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_reflecttype": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_reflecttype"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_reflecttype_from_smelting_egg_reflecttype"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_reflecttype"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_reflecttype_from_smelting_egg_reflecttype"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_disarmingvoice_from_smelting_tm_disarmingvoice"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_disarmingvoice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_disarmingvoice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_disarmingvoice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_disarmingvoice_from_smelting_tm_disarmingvoice"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_magicalleaf_from_smelting_tm_magicalleaf"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_magicalleaf": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_magicalleaf"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_magicalleaf"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_magicalleaf_from_smelting_tm_magicalleaf"
+    ]
+  }
+}

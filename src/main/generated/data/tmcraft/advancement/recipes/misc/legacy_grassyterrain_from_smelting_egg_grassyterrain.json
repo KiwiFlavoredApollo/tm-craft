@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_grassyterrain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_grassyterrain"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_grassyterrain_from_smelting_egg_grassyterrain"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_grassyterrain"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_grassyterrain_from_smelting_egg_grassyterrain"
+    ]
+  }
+}

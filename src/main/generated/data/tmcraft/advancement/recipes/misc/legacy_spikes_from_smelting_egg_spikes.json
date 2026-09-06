@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_spikes": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_spikes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spikes_from_smelting_egg_spikes"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_spikes"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spikes_from_smelting_egg_spikes"
+    ]
+  }
+}

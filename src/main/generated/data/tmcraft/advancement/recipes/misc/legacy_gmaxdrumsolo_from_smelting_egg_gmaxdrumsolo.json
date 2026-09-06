@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxdrumsolo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxdrumsolo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxdrumsolo_from_smelting_egg_gmaxdrumsolo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxdrumsolo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxdrumsolo_from_smelting_egg_gmaxdrumsolo"
+    ]
+  }
+}

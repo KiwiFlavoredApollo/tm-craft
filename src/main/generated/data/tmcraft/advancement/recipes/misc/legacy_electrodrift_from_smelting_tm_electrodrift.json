@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_electrodrift_from_smelting_tm_electrodrift"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_electrodrift": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_electrodrift"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_electrodrift"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_electrodrift_from_smelting_tm_electrodrift"
+    ]
+  }
+}

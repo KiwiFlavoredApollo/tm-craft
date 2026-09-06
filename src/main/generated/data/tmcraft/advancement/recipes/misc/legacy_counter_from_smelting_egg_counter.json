@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_counter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_counter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_counter_from_smelting_egg_counter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_counter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_counter_from_smelting_egg_counter"
+    ]
+  }
+}

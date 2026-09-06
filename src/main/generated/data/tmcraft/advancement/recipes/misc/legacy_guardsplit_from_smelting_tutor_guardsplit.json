@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_guardsplit_from_smelting_tutor_guardsplit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_guardsplit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_guardsplit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_guardsplit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_guardsplit_from_smelting_tutor_guardsplit"
+    ]
+  }
+}

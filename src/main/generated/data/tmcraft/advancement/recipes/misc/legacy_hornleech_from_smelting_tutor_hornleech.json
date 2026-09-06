@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hornleech_from_smelting_tutor_hornleech"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_hornleech": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_hornleech"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_hornleech"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hornleech_from_smelting_tutor_hornleech"
+    ]
+  }
+}

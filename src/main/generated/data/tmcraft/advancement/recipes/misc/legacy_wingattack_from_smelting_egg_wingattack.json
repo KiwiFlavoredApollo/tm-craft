@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_wingattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_wingattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_wingattack_from_smelting_egg_wingattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_wingattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_wingattack_from_smelting_egg_wingattack"
+    ]
+  }
+}

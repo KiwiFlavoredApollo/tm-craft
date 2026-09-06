@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_hammerarm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_hammerarm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hammerarm_from_smelting_egg_hammerarm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_hammerarm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hammerarm_from_smelting_egg_hammerarm"
+    ]
+  }
+}

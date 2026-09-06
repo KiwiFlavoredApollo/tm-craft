@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flashcannon_from_smelting_tm_flashcannon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_flashcannon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_flashcannon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_flashcannon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flashcannon_from_smelting_tm_flashcannon"
+    ]
+  }
+}

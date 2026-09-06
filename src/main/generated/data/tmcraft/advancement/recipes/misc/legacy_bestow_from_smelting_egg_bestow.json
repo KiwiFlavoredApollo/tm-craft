@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_bestow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_bestow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bestow_from_smelting_egg_bestow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_bestow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bestow_from_smelting_egg_bestow"
+    ]
+  }
+}

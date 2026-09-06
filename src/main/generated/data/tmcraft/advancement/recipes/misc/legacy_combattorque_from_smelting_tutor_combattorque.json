@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_combattorque_from_smelting_tutor_combattorque"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_combattorque": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_combattorque"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_combattorque"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_combattorque_from_smelting_tutor_combattorque"
+    ]
+  }
+}

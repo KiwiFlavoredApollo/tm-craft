@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_ragepowder_from_smelting_tutor_ragepowder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_ragepowder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_ragepowder"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_ragepowder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_ragepowder_from_smelting_tutor_ragepowder"
+    ]
+  }
+}

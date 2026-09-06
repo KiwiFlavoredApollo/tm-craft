@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_leer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_leer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_leer_from_smelting_egg_leer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_leer"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_leer_from_smelting_egg_leer"
+    ]
+  }
+}

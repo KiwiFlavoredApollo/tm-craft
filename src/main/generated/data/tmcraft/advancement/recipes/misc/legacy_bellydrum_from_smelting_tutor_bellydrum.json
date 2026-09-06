@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bellydrum_from_smelting_tutor_bellydrum"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_bellydrum": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_bellydrum"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_bellydrum"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bellydrum_from_smelting_tutor_bellydrum"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_focuspunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_focuspunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_focuspunch_from_smelting_egg_focuspunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_focuspunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_focuspunch_from_smelting_egg_focuspunch"
+    ]
+  }
+}

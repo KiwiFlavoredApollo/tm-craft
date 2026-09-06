@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_blastburn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_blastburn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_blastburn_from_smelting_egg_blastburn"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_blastburn"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_blastburn_from_smelting_egg_blastburn"
+    ]
+  }
+}

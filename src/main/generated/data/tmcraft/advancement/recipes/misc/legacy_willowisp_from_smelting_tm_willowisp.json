@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_willowisp_from_smelting_tm_willowisp"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_willowisp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_willowisp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_willowisp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_willowisp_from_smelting_tm_willowisp"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_temperflare_from_smelting_tm_temperflare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_temperflare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_temperflare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_temperflare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_temperflare_from_smelting_tm_temperflare"
+    ]
+  }
+}

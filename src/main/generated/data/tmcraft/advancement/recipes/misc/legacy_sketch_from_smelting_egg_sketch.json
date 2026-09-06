@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_sketch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_sketch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sketch_from_smelting_egg_sketch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_sketch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sketch_from_smelting_egg_sketch"
+    ]
+  }
+}

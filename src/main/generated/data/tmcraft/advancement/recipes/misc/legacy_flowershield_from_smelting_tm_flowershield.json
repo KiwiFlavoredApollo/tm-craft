@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flowershield_from_smelting_tm_flowershield"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_flowershield": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_flowershield"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_flowershield"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flowershield_from_smelting_tm_flowershield"
+    ]
+  }
+}

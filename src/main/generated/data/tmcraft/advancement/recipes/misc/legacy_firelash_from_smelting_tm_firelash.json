@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_firelash_from_smelting_tm_firelash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_firelash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_firelash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_firelash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_firelash_from_smelting_tm_firelash"
+    ]
+  }
+}

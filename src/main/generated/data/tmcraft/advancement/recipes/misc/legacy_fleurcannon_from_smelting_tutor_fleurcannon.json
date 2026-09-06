@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_fleurcannon_from_smelting_tutor_fleurcannon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_fleurcannon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_fleurcannon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_fleurcannon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_fleurcannon_from_smelting_tutor_fleurcannon"
+    ]
+  }
+}

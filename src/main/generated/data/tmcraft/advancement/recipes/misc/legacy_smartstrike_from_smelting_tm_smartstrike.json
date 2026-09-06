@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_smartstrike_from_smelting_tm_smartstrike"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_smartstrike": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_smartstrike"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_smartstrike"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_smartstrike_from_smelting_tm_smartstrike"
+    ]
+  }
+}

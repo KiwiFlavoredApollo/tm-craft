@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_autotomize_from_smelting_tm_autotomize"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_autotomize": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_autotomize"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_autotomize"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_autotomize_from_smelting_tm_autotomize"
+    ]
+  }
+}

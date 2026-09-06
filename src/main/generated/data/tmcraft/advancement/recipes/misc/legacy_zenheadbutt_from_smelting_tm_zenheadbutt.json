@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_zenheadbutt_from_smelting_tm_zenheadbutt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_zenheadbutt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_zenheadbutt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_zenheadbutt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_zenheadbutt_from_smelting_tm_zenheadbutt"
+    ]
+  }
+}

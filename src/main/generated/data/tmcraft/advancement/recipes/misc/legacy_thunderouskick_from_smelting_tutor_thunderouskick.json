@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_thunderouskick_from_smelting_tutor_thunderouskick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_thunderouskick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_thunderouskick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_thunderouskick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_thunderouskick_from_smelting_tutor_thunderouskick"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_risingvoltage_from_smelting_tutor_risingvoltage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_risingvoltage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_risingvoltage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_risingvoltage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_risingvoltage_from_smelting_tutor_risingvoltage"
+    ]
+  }
+}

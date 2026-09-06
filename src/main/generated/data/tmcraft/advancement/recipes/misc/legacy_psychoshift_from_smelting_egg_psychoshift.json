@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_psychoshift": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_psychoshift"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_psychoshift_from_smelting_egg_psychoshift"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_psychoshift"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_psychoshift_from_smelting_egg_psychoshift"
+    ]
+  }
+}

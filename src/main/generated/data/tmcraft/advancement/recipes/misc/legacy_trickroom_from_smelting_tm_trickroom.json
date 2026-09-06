@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_trickroom_from_smelting_tm_trickroom"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_trickroom": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_trickroom"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_trickroom"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_trickroom_from_smelting_tm_trickroom"
+    ]
+  }
+}

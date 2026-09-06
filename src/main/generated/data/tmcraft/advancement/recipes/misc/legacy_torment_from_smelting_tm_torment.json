@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_torment_from_smelting_tm_torment"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_torment": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_torment"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_torment"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_torment_from_smelting_tm_torment"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_geomancy_from_smelting_tutor_geomancy"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_geomancy": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_geomancy"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_geomancy"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_geomancy_from_smelting_tutor_geomancy"
+    ]
+  }
+}

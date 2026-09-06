@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_blizzard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_blizzard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_blizzard_from_smelting_egg_blizzard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_blizzard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_blizzard_from_smelting_egg_blizzard"
+    ]
+  }
+}

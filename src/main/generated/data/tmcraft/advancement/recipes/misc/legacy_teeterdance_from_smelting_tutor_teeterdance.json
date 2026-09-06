@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_teeterdance_from_smelting_tutor_teeterdance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_teeterdance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_teeterdance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_teeterdance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_teeterdance_from_smelting_tutor_teeterdance"
+    ]
+  }
+}

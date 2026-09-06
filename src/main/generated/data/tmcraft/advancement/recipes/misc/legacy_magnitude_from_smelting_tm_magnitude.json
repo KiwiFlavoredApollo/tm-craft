@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_magnitude_from_smelting_tm_magnitude"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_magnitude": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_magnitude"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_magnitude"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_magnitude_from_smelting_tm_magnitude"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_shockwave": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_shockwave"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_shockwave_from_smelting_egg_shockwave"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_shockwave"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_shockwave_from_smelting_egg_shockwave"
+    ]
+  }
+}

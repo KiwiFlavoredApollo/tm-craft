@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_noretreat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_noretreat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_noretreat_from_smelting_egg_noretreat"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_noretreat"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_noretreat_from_smelting_egg_noretreat"
+    ]
+  }
+}

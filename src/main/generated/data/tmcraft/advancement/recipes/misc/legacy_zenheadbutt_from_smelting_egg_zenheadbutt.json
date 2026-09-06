@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_zenheadbutt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_zenheadbutt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_zenheadbutt_from_smelting_egg_zenheadbutt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_zenheadbutt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_zenheadbutt_from_smelting_egg_zenheadbutt"
+    ]
+  }
+}

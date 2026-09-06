@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_honeclaws_from_smelting_tutor_honeclaws"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_honeclaws": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_honeclaws"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_honeclaws"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_honeclaws_from_smelting_tutor_honeclaws"
+    ]
+  }
+}

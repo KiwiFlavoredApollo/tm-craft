@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spiritshackle_from_smelting_tm_spiritshackle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_spiritshackle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_spiritshackle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_spiritshackle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spiritshackle_from_smelting_tm_spiritshackle"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_cut": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_cut"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_cut_from_smelting_egg_cut"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_cut"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_cut_from_smelting_egg_cut"
+    ]
+  }
+}

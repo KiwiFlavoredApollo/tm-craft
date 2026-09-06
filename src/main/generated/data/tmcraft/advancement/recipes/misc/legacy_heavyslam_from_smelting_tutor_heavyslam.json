@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_heavyslam_from_smelting_tutor_heavyslam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_heavyslam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_heavyslam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_heavyslam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_heavyslam_from_smelting_tutor_heavyslam"
+    ]
+  }
+}

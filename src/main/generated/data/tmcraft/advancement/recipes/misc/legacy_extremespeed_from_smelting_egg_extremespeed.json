@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_extremespeed": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_extremespeed"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_extremespeed_from_smelting_egg_extremespeed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_extremespeed"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_extremespeed_from_smelting_egg_extremespeed"
+    ]
+  }
+}

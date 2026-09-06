@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_magicaltorque_from_smelting_tm_magicaltorque"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_magicaltorque": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_magicaltorque"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_magicaltorque"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_magicaltorque_from_smelting_tm_magicaltorque"
+    ]
+  }
+}

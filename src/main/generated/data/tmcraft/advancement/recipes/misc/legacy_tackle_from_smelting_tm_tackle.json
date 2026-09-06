@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_tackle_from_smelting_tm_tackle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_tackle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_tackle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_tackle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_tackle_from_smelting_tm_tackle"
+    ]
+  }
+}

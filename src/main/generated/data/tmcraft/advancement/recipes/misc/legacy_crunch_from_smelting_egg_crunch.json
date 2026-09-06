@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_crunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_crunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_crunch_from_smelting_egg_crunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_crunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_crunch_from_smelting_egg_crunch"
+    ]
+  }
+}

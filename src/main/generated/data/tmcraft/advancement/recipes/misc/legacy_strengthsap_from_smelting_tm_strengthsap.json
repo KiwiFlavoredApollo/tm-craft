@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_strengthsap_from_smelting_tm_strengthsap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_strengthsap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_strengthsap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_strengthsap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_strengthsap_from_smelting_tm_strengthsap"
+    ]
+  }
+}

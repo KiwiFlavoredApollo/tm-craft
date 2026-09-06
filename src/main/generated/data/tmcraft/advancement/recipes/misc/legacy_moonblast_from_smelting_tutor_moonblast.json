@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_moonblast_from_smelting_tutor_moonblast"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_moonblast": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_moonblast"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_moonblast"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_moonblast_from_smelting_tutor_moonblast"
+    ]
+  }
+}

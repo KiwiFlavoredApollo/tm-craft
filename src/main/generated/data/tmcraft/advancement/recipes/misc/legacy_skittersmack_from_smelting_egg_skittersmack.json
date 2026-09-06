@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_skittersmack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_skittersmack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_skittersmack_from_smelting_egg_skittersmack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_skittersmack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_skittersmack_from_smelting_egg_skittersmack"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_maliciousmoonsault": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_maliciousmoonsault"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_maliciousmoonsault_from_smelting_egg_maliciousmoonsault"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_maliciousmoonsault"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_maliciousmoonsault_from_smelting_egg_maliciousmoonsault"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_quickguard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_quickguard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_quickguard_from_smelting_egg_quickguard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_quickguard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_quickguard_from_smelting_egg_quickguard"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_razorwind_from_smelting_tm_razorwind"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_razorwind": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_razorwind"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_razorwind"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_razorwind_from_smelting_tm_razorwind"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spitup_from_smelting_tm_spitup"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_spitup": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_spitup"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_spitup"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spitup_from_smelting_tm_spitup"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_liquidation": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_liquidation"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_liquidation_from_smelting_egg_liquidation"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_liquidation"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_liquidation_from_smelting_egg_liquidation"
+    ]
+  }
+}

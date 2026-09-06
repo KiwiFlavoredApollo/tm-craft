@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_chloroblast": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_chloroblast"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_chloroblast_from_smelting_egg_chloroblast"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_chloroblast"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_chloroblast_from_smelting_egg_chloroblast"
+    ]
+  }
+}

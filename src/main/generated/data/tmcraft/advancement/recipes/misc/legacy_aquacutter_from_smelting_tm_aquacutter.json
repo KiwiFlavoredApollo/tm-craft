@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_aquacutter_from_smelting_tm_aquacutter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_aquacutter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_aquacutter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_aquacutter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_aquacutter_from_smelting_tm_aquacutter"
+    ]
+  }
+}

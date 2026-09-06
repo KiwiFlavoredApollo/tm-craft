@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_skyuppercut": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_skyuppercut"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_skyuppercut_from_smelting_egg_skyuppercut"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_skyuppercut"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_skyuppercut_from_smelting_egg_skyuppercut"
+    ]
+  }
+}

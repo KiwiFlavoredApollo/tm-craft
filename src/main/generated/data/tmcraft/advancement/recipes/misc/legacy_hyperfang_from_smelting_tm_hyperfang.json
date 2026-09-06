@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hyperfang_from_smelting_tm_hyperfang"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_hyperfang": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_hyperfang"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_hyperfang"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hyperfang_from_smelting_tm_hyperfang"
+    ]
+  }
+}

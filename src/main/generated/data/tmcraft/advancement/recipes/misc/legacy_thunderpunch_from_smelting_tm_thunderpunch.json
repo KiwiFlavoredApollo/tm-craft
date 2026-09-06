@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_thunderpunch_from_smelting_tm_thunderpunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_thunderpunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_thunderpunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_thunderpunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_thunderpunch_from_smelting_tm_thunderpunch"
+    ]
+  }
+}

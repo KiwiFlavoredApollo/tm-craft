@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_thousandwaves": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_thousandwaves"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_thousandwaves_from_smelting_egg_thousandwaves"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_thousandwaves"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_thousandwaves_from_smelting_egg_thousandwaves"
+    ]
+  }
+}

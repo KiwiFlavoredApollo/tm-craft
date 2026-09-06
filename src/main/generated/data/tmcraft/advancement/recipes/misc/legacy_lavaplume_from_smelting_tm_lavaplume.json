@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lavaplume_from_smelting_tm_lavaplume"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_lavaplume": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_lavaplume"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_lavaplume"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lavaplume_from_smelting_tm_lavaplume"
+    ]
+  }
+}

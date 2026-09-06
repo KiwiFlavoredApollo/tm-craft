@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_powertrip_from_smelting_tm_powertrip"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_powertrip": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_powertrip"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_powertrip"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_powertrip_from_smelting_tm_powertrip"
+    ]
+  }
+}

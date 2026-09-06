@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_seedflare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_seedflare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_seedflare_from_smelting_egg_seedflare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_seedflare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_seedflare_from_smelting_egg_seedflare"
+    ]
+  }
+}

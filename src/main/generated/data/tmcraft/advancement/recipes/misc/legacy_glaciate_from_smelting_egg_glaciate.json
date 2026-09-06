@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_glaciate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_glaciate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_glaciate_from_smelting_egg_glaciate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_glaciate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_glaciate_from_smelting_egg_glaciate"
+    ]
+  }
+}

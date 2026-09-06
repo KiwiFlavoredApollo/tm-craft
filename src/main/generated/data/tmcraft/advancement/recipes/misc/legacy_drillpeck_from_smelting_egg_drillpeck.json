@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_drillpeck": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_drillpeck"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_drillpeck_from_smelting_egg_drillpeck"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_drillpeck"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_drillpeck_from_smelting_egg_drillpeck"
+    ]
+  }
+}

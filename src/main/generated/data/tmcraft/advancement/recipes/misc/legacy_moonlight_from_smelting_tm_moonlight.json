@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_moonlight_from_smelting_tm_moonlight"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_moonlight": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_moonlight"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_moonlight"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_moonlight_from_smelting_tm_moonlight"
+    ]
+  }
+}

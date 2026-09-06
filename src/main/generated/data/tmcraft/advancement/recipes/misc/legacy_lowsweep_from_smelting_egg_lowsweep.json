@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_lowsweep": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_lowsweep"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lowsweep_from_smelting_egg_lowsweep"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_lowsweep"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lowsweep_from_smelting_egg_lowsweep"
+    ]
+  }
+}

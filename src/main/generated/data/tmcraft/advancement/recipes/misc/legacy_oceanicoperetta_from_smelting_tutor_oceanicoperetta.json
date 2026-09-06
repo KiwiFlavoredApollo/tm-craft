@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_oceanicoperetta_from_smelting_tutor_oceanicoperetta"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_oceanicoperetta": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_oceanicoperetta"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_oceanicoperetta"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_oceanicoperetta_from_smelting_tutor_oceanicoperetta"
+    ]
+  }
+}

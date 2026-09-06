@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_crushgrip_from_smelting_tutor_crushgrip"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_crushgrip": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_crushgrip"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_crushgrip"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_crushgrip_from_smelting_tutor_crushgrip"
+    ]
+  }
+}

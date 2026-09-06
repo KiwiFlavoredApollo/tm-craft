@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_iceshard_from_smelting_tm_iceshard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_iceshard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_iceshard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_iceshard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_iceshard_from_smelting_tm_iceshard"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bubblebeam_from_smelting_tutor_bubblebeam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_bubblebeam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_bubblebeam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_bubblebeam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bubblebeam_from_smelting_tutor_bubblebeam"
+    ]
+  }
+}

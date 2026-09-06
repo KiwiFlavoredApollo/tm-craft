@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_shadowforce": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_shadowforce"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_shadowforce_from_smelting_egg_shadowforce"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_shadowforce"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_shadowforce_from_smelting_egg_shadowforce"
+    ]
+  }
+}

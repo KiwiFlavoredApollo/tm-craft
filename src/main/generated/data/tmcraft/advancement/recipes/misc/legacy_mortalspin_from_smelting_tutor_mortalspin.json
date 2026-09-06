@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mortalspin_from_smelting_tutor_mortalspin"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_mortalspin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_mortalspin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_mortalspin"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mortalspin_from_smelting_tutor_mortalspin"
+    ]
+  }
+}

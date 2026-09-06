@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_seismictoss_from_smelting_tutor_seismictoss"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_seismictoss": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_seismictoss"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_seismictoss"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_seismictoss_from_smelting_tutor_seismictoss"
+    ]
+  }
+}

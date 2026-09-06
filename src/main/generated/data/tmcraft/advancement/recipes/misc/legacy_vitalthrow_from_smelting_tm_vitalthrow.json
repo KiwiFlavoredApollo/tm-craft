@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_vitalthrow_from_smelting_tm_vitalthrow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_vitalthrow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_vitalthrow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_vitalthrow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_vitalthrow_from_smelting_tm_vitalthrow"
+    ]
+  }
+}

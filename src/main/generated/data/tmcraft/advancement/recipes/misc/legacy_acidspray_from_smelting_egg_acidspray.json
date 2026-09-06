@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_acidspray": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_acidspray"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_acidspray_from_smelting_egg_acidspray"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_acidspray"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_acidspray_from_smelting_egg_acidspray"
+    ]
+  }
+}

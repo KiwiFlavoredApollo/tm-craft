@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lunge_from_smelting_tm_lunge"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_lunge": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_lunge"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_lunge"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lunge_from_smelting_tm_lunge"
+    ]
+  }
+}

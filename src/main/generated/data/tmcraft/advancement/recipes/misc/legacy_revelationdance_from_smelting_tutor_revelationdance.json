@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_revelationdance_from_smelting_tutor_revelationdance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_revelationdance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_revelationdance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_revelationdance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_revelationdance_from_smelting_tutor_revelationdance"
+    ]
+  }
+}

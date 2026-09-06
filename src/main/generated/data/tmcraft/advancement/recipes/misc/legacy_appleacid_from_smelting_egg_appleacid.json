@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_appleacid": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_appleacid"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_appleacid_from_smelting_egg_appleacid"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_appleacid"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_appleacid_from_smelting_egg_appleacid"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_junglehealing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_junglehealing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_junglehealing_from_smelting_egg_junglehealing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_junglehealing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_junglehealing_from_smelting_egg_junglehealing"
+    ]
+  }
+}

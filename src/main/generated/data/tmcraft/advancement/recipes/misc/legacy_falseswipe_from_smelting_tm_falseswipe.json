@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_falseswipe_from_smelting_tm_falseswipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_falseswipe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_falseswipe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_falseswipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_falseswipe_from_smelting_tm_falseswipe"
+    ]
+  }
+}

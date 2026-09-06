@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_stuffcheeks_from_smelting_tm_stuffcheeks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_stuffcheeks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_stuffcheeks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_stuffcheeks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_stuffcheeks_from_smelting_tm_stuffcheeks"
+    ]
+  }
+}

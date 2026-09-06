@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxfireball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxfireball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxfireball_from_smelting_egg_gmaxfireball"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxfireball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxfireball_from_smelting_egg_gmaxfireball"
+    ]
+  }
+}

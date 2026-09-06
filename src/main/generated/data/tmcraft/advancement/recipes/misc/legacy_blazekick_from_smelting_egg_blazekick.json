@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_blazekick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_blazekick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_blazekick_from_smelting_egg_blazekick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_blazekick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_blazekick_from_smelting_egg_blazekick"
+    ]
+  }
+}

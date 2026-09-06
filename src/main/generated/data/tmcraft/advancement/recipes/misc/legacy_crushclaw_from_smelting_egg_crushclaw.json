@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_crushclaw": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_crushclaw"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_crushclaw_from_smelting_egg_crushclaw"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_crushclaw"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_crushclaw_from_smelting_egg_crushclaw"
+    ]
+  }
+}

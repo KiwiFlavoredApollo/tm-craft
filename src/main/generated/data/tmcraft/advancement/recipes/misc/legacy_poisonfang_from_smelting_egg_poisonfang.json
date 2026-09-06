@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_poisonfang": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_poisonfang"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_poisonfang_from_smelting_egg_poisonfang"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_poisonfang"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_poisonfang_from_smelting_egg_poisonfang"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_worryseed": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_worryseed"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_worryseed_from_smelting_egg_worryseed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_worryseed"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_worryseed_from_smelting_egg_worryseed"
+    ]
+  }
+}

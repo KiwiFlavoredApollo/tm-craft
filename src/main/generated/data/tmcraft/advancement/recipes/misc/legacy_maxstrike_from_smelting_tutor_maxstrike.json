@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_maxstrike_from_smelting_tutor_maxstrike"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_maxstrike": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_maxstrike"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_maxstrike"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_maxstrike_from_smelting_tutor_maxstrike"
+    ]
+  }
+}

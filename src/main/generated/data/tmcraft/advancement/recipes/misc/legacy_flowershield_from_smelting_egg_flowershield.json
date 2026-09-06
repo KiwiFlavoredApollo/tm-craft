@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_flowershield": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_flowershield"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flowershield_from_smelting_egg_flowershield"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_flowershield"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flowershield_from_smelting_egg_flowershield"
+    ]
+  }
+}

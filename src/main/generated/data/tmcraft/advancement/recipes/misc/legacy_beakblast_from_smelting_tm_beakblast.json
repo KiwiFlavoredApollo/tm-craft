@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_beakblast_from_smelting_tm_beakblast"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_beakblast": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_beakblast"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_beakblast"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_beakblast_from_smelting_tm_beakblast"
+    ]
+  }
+}

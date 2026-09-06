@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lowsweep_from_smelting_tutor_lowsweep"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_lowsweep": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_lowsweep"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_lowsweep"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lowsweep_from_smelting_tutor_lowsweep"
+    ]
+  }
+}

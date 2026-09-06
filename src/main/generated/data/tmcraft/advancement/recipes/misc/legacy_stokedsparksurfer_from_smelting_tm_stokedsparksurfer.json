@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_stokedsparksurfer_from_smelting_tm_stokedsparksurfer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_stokedsparksurfer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_stokedsparksurfer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_stokedsparksurfer"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_stokedsparksurfer_from_smelting_tm_stokedsparksurfer"
+    ]
+  }
+}

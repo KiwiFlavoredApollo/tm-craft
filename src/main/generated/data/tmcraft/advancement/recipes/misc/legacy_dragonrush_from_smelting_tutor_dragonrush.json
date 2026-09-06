@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_dragonrush_from_smelting_tutor_dragonrush"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_dragonrush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_dragonrush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_dragonrush"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_dragonrush_from_smelting_tutor_dragonrush"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_doubleslap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_doubleslap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_doubleslap_from_smelting_egg_doubleslap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_doubleslap"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_doubleslap_from_smelting_egg_doubleslap"
+    ]
+  }
+}

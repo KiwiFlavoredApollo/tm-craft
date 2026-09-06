@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_neverendingnightmare_from_smelting_tm_neverendingnightmare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_neverendingnightmare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_neverendingnightmare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_neverendingnightmare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_neverendingnightmare_from_smelting_tm_neverendingnightmare"
+    ]
+  }
+}

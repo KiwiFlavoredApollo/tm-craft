@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_energyball_from_smelting_tm_energyball"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_energyball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_energyball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_energyball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_energyball_from_smelting_tm_energyball"
+    ]
+  }
+}

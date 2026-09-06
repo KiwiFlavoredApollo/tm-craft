@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_wavecrash_from_smelting_tm_wavecrash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_wavecrash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_wavecrash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_wavecrash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_wavecrash_from_smelting_tm_wavecrash"
+    ]
+  }
+}

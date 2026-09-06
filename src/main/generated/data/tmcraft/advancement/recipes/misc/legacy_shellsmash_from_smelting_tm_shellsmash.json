@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_shellsmash_from_smelting_tm_shellsmash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_shellsmash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_shellsmash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_shellsmash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_shellsmash_from_smelting_tm_shellsmash"
+    ]
+  }
+}

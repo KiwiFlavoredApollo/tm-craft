@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_catastropika_from_smelting_tutor_catastropika"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_catastropika": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_catastropika"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_catastropika"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_catastropika_from_smelting_tutor_catastropika"
+    ]
+  }
+}

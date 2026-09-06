@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mudshot_from_smelting_tutor_mudshot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_mudshot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_mudshot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_mudshot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mudshot_from_smelting_tutor_mudshot"
+    ]
+  }
+}

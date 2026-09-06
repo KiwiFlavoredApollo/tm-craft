@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_branchpoke_from_smelting_tm_branchpoke"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_branchpoke": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_branchpoke"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_branchpoke"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_branchpoke_from_smelting_tm_branchpoke"
+    ]
+  }
+}

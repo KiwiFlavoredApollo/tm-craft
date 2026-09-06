@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_hornattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_hornattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hornattack_from_smelting_egg_hornattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_hornattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hornattack_from_smelting_egg_hornattack"
+    ]
+  }
+}

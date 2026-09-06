@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_foresight_from_smelting_tm_foresight"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_foresight": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_foresight"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_foresight"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_foresight_from_smelting_tm_foresight"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_revivalblessing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_revivalblessing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_revivalblessing_from_smelting_egg_revivalblessing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_revivalblessing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_revivalblessing_from_smelting_egg_revivalblessing"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_maxquake": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_maxquake"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_maxquake_from_smelting_egg_maxquake"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_maxquake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_maxquake_from_smelting_egg_maxquake"
+    ]
+  }
+}

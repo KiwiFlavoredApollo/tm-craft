@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_10000000voltthunderbolt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_10000000voltthunderbolt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_10000000voltthunderbolt_from_smelting_egg_10000000voltthunderbolt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_10000000voltthunderbolt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_10000000voltthunderbolt_from_smelting_egg_10000000voltthunderbolt"
+    ]
+  }
+}

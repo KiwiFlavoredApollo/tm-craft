@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_spotlight": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_spotlight"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spotlight_from_smelting_egg_spotlight"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_spotlight"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spotlight_from_smelting_egg_spotlight"
+    ]
+  }
+}

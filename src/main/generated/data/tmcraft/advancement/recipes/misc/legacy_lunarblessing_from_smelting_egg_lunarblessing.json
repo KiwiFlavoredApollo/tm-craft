@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_lunarblessing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_lunarblessing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lunarblessing_from_smelting_egg_lunarblessing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_lunarblessing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lunarblessing_from_smelting_egg_lunarblessing"
+    ]
+  }
+}

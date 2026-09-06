@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_mightycleave": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_mightycleave"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mightycleave_from_smelting_egg_mightycleave"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_mightycleave"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mightycleave_from_smelting_egg_mightycleave"
+    ]
+  }
+}

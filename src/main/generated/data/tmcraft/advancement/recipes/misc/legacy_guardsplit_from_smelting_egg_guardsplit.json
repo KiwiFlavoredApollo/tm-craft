@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_guardsplit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_guardsplit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_guardsplit_from_smelting_egg_guardsplit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_guardsplit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_guardsplit_from_smelting_egg_guardsplit"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_darkvoid": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_darkvoid"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_darkvoid_from_smelting_egg_darkvoid"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_darkvoid"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_darkvoid_from_smelting_egg_darkvoid"
+    ]
+  }
+}

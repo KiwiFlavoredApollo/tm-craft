@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_razorleaf": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_razorleaf"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_razorleaf_from_smelting_egg_razorleaf"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_razorleaf"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_razorleaf_from_smelting_egg_razorleaf"
+    ]
+  }
+}

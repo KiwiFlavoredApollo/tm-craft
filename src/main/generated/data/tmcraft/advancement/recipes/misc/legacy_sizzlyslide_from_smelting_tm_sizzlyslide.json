@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sizzlyslide_from_smelting_tm_sizzlyslide"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_sizzlyslide": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_sizzlyslide"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_sizzlyslide"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sizzlyslide_from_smelting_tm_sizzlyslide"
+    ]
+  }
+}

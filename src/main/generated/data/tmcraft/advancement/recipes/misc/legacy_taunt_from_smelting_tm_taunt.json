@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_taunt_from_smelting_tm_taunt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_taunt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_taunt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_taunt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_taunt_from_smelting_tm_taunt"
+    ]
+  }
+}

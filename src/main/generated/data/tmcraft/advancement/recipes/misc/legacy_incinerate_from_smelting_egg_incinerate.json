@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_incinerate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_incinerate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_incinerate_from_smelting_egg_incinerate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_incinerate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_incinerate_from_smelting_egg_incinerate"
+    ]
+  }
+}

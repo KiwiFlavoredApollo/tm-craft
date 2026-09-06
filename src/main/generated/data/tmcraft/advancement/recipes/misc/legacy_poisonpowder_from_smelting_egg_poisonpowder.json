@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_poisonpowder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_poisonpowder"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_poisonpowder_from_smelting_egg_poisonpowder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_poisonpowder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_poisonpowder_from_smelting_egg_poisonpowder"
+    ]
+  }
+}

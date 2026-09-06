@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_muddywater_from_smelting_tm_muddywater"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_muddywater": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_muddywater"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_muddywater"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_muddywater_from_smelting_tm_muddywater"
+    ]
+  }
+}

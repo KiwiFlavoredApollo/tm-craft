@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_poweruppunch_from_smelting_tutor_poweruppunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_poweruppunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_poweruppunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_poweruppunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_poweruppunch_from_smelting_tutor_poweruppunch"
+    ]
+  }
+}

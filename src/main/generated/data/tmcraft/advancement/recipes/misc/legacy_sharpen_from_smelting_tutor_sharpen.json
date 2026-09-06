@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sharpen_from_smelting_tutor_sharpen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_sharpen": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_sharpen"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_sharpen"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sharpen_from_smelting_tutor_sharpen"
+    ]
+  }
+}

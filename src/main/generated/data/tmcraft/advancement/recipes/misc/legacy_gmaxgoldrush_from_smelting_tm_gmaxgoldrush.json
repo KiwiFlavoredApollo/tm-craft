@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxgoldrush_from_smelting_tm_gmaxgoldrush"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_gmaxgoldrush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_gmaxgoldrush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_gmaxgoldrush"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxgoldrush_from_smelting_tm_gmaxgoldrush"
+    ]
+  }
+}

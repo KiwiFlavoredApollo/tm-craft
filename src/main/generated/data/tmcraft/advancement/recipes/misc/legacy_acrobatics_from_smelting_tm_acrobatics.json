@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_acrobatics_from_smelting_tm_acrobatics"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_acrobatics": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_acrobatics"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_acrobatics"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_acrobatics_from_smelting_tm_acrobatics"
+    ]
+  }
+}

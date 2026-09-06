@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spiderweb_from_smelting_tm_spiderweb"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_spiderweb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_spiderweb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_spiderweb"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spiderweb_from_smelting_tm_spiderweb"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gunkshot_from_smelting_tm_gunkshot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_gunkshot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_gunkshot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_gunkshot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gunkshot_from_smelting_tm_gunkshot"
+    ]
+  }
+}

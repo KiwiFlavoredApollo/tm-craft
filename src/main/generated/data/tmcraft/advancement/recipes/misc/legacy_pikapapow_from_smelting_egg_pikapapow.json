@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_pikapapow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_pikapapow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_pikapapow_from_smelting_egg_pikapapow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_pikapapow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_pikapapow_from_smelting_egg_pikapapow"
+    ]
+  }
+}

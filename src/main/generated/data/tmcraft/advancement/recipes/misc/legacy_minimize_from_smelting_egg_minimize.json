@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_minimize": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_minimize"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_minimize_from_smelting_egg_minimize"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_minimize"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_minimize_from_smelting_egg_minimize"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_meanlook_from_smelting_tm_meanlook"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_meanlook": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_meanlook"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_meanlook"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_meanlook_from_smelting_tm_meanlook"
+    ]
+  }
+}

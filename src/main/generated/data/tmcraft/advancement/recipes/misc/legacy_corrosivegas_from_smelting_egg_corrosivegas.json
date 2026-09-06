@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_corrosivegas": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_corrosivegas"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_corrosivegas_from_smelting_egg_corrosivegas"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_corrosivegas"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_corrosivegas_from_smelting_egg_corrosivegas"
+    ]
+  }
+}

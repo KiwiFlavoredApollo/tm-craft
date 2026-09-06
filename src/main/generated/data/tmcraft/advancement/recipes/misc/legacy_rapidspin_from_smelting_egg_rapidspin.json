@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_rapidspin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_rapidspin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_rapidspin_from_smelting_egg_rapidspin"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_rapidspin"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_rapidspin_from_smelting_egg_rapidspin"
+    ]
+  }
+}

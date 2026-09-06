@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_mirrormove": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_mirrormove"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mirrormove_from_smelting_egg_mirrormove"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_mirrormove"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mirrormove_from_smelting_egg_mirrormove"
+    ]
+  }
+}

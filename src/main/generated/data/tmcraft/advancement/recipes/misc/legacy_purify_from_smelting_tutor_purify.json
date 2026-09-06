@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_purify_from_smelting_tutor_purify"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_purify": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_purify"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_purify"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_purify_from_smelting_tutor_purify"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_weatherball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_weatherball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_weatherball_from_smelting_egg_weatherball"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_weatherball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_weatherball_from_smelting_egg_weatherball"
+    ]
+  }
+}

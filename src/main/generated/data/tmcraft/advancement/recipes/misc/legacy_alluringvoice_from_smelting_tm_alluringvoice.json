@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_alluringvoice_from_smelting_tm_alluringvoice"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_alluringvoice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_alluringvoice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_alluringvoice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_alluringvoice_from_smelting_tm_alluringvoice"
+    ]
+  }
+}

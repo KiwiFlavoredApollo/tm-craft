@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_hyperfang": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_hyperfang"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hyperfang_from_smelting_egg_hyperfang"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_hyperfang"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hyperfang_from_smelting_egg_hyperfang"
+    ]
+  }
+}

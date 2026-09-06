@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bulletseed_from_smelting_tm_bulletseed"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_bulletseed": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_bulletseed"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_bulletseed"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bulletseed_from_smelting_tm_bulletseed"
+    ]
+  }
+}

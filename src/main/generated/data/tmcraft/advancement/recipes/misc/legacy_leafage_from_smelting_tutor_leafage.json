@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_leafage_from_smelting_tutor_leafage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_leafage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_leafage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_leafage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_leafage_from_smelting_tutor_leafage"
+    ]
+  }
+}

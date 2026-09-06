@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_pulverizingpancake_from_smelting_tutor_pulverizingpancake"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_pulverizingpancake": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_pulverizingpancake"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_pulverizingpancake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_pulverizingpancake_from_smelting_tutor_pulverizingpancake"
+    ]
+  }
+}

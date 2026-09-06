@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_celebrate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_celebrate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_celebrate_from_smelting_egg_celebrate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_celebrate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_celebrate_from_smelting_egg_celebrate"
+    ]
+  }
+}

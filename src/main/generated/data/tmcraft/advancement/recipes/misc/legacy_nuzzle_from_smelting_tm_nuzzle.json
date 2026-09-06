@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_nuzzle_from_smelting_tm_nuzzle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_nuzzle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_nuzzle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_nuzzle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_nuzzle_from_smelting_tm_nuzzle"
+    ]
+  }
+}

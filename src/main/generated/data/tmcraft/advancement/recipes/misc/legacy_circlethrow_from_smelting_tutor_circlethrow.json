@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_circlethrow_from_smelting_tutor_circlethrow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_circlethrow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_circlethrow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_circlethrow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_circlethrow_from_smelting_tutor_circlethrow"
+    ]
+  }
+}

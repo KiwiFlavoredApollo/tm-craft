@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_nightslash_from_smelting_tutor_nightslash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_nightslash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_nightslash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_nightslash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_nightslash_from_smelting_tutor_nightslash"
+    ]
+  }
+}

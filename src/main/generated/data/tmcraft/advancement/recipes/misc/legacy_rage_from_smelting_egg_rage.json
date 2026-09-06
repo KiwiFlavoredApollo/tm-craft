@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_rage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_rage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_rage_from_smelting_egg_rage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_rage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_rage_from_smelting_egg_rage"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_firefang": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_firefang"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_firefang_from_smelting_egg_firefang"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_firefang"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_firefang_from_smelting_egg_firefang"
+    ]
+  }
+}

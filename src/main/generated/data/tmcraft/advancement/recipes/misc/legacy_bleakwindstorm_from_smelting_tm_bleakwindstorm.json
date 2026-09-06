@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_bleakwindstorm_from_smelting_tm_bleakwindstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_bleakwindstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_bleakwindstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_bleakwindstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_bleakwindstorm_from_smelting_tm_bleakwindstorm"
+    ]
+  }
+}

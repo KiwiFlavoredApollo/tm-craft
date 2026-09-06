@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_explosion_from_smelting_tutor_explosion"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_explosion": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_explosion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_explosion"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_explosion_from_smelting_tutor_explosion"
+    ]
+  }
+}

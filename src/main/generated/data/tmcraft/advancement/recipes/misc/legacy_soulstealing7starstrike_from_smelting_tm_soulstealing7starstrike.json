@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_soulstealing7starstrike_from_smelting_tm_soulstealing7starstrike"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_soulstealing7starstrike": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_soulstealing7starstrike"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_soulstealing7starstrike"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_soulstealing7starstrike_from_smelting_tm_soulstealing7starstrike"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_seedflare_from_smelting_tutor_seedflare"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_seedflare": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_seedflare"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_seedflare"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_seedflare_from_smelting_tutor_seedflare"
+    ]
+  }
+}

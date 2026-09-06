@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxstonesurge_from_smelting_tm_gmaxstonesurge"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_gmaxstonesurge": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_gmaxstonesurge"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_gmaxstonesurge"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxstonesurge_from_smelting_tm_gmaxstonesurge"
+    ]
+  }
+}

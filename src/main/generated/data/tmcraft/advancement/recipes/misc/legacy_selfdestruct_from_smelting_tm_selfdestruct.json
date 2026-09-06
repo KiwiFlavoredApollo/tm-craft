@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_selfdestruct_from_smelting_tm_selfdestruct"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_selfdestruct": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_selfdestruct"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_selfdestruct"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_selfdestruct_from_smelting_tm_selfdestruct"
+    ]
+  }
+}

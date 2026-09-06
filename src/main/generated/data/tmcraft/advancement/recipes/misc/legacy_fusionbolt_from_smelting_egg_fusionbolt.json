@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_fusionbolt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_fusionbolt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_fusionbolt_from_smelting_egg_fusionbolt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_fusionbolt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_fusionbolt_from_smelting_egg_fusionbolt"
+    ]
+  }
+}

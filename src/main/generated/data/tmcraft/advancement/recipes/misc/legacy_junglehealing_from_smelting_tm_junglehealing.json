@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_junglehealing_from_smelting_tm_junglehealing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_junglehealing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_junglehealing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_junglehealing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_junglehealing_from_smelting_tm_junglehealing"
+    ]
+  }
+}

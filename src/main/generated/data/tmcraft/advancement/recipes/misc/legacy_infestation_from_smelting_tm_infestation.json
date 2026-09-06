@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_infestation_from_smelting_tm_infestation"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_infestation": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_infestation"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_infestation"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_infestation_from_smelting_tm_infestation"
+    ]
+  }
+}

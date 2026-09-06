@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_defensecurl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_defensecurl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_defensecurl_from_smelting_egg_defensecurl"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_defensecurl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_defensecurl_from_smelting_egg_defensecurl"
+    ]
+  }
+}

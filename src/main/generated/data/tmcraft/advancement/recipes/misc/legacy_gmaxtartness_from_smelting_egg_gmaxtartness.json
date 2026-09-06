@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxtartness": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxtartness"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxtartness_from_smelting_egg_gmaxtartness"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxtartness"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxtartness_from_smelting_egg_gmaxtartness"
+    ]
+  }
+}

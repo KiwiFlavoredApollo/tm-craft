@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_psychocut": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_psychocut"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_psychocut_from_smelting_egg_psychocut"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_psychocut"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_psychocut_from_smelting_egg_psychocut"
+    ]
+  }
+}

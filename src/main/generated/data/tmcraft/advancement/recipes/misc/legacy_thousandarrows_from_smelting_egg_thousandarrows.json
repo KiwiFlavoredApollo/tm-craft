@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_thousandarrows": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_thousandarrows"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_thousandarrows_from_smelting_egg_thousandarrows"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_thousandarrows"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_thousandarrows_from_smelting_egg_thousandarrows"
+    ]
+  }
+}

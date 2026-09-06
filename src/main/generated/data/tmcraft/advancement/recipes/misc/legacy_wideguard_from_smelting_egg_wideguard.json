@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_wideguard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_wideguard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_wideguard_from_smelting_egg_wideguard"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_wideguard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_wideguard_from_smelting_egg_wideguard"
+    ]
+  }
+}

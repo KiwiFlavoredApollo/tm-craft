@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_drumbeating_from_smelting_tm_drumbeating"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_drumbeating": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_drumbeating"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_drumbeating"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_drumbeating_from_smelting_tm_drumbeating"
+    ]
+  }
+}

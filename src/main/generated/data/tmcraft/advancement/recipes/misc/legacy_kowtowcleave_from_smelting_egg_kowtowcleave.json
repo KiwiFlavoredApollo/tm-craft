@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_kowtowcleave": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_kowtowcleave"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_kowtowcleave_from_smelting_egg_kowtowcleave"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_kowtowcleave"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_kowtowcleave_from_smelting_egg_kowtowcleave"
+    ]
+  }
+}

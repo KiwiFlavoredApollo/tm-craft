@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_upperhand": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_upperhand"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_upperhand_from_smelting_egg_upperhand"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_upperhand"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_upperhand_from_smelting_egg_upperhand"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_anchorshot_from_smelting_tm_anchorshot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_anchorshot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_anchorshot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_anchorshot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_anchorshot_from_smelting_tm_anchorshot"
+    ]
+  }
+}

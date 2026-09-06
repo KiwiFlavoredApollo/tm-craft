@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_coaching": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_coaching"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_coaching_from_smelting_egg_coaching"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_coaching"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_coaching_from_smelting_egg_coaching"
+    ]
+  }
+}

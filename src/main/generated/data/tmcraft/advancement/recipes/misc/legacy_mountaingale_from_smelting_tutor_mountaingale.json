@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mountaingale_from_smelting_tutor_mountaingale"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_mountaingale": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_mountaingale"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_mountaingale"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mountaingale_from_smelting_tutor_mountaingale"
+    ]
+  }
+}

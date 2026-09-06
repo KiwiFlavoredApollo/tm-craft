@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_chargebeam_from_smelting_tm_chargebeam"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_chargebeam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_chargebeam"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_chargebeam"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_chargebeam_from_smelting_tm_chargebeam"
+    ]
+  }
+}

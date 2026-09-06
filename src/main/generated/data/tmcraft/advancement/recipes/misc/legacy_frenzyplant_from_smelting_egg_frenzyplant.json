@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_frenzyplant": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_frenzyplant"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_frenzyplant_from_smelting_egg_frenzyplant"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_frenzyplant"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_frenzyplant_from_smelting_egg_frenzyplant"
+    ]
+  }
+}

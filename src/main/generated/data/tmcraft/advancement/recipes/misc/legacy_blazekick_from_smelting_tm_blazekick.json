@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_blazekick_from_smelting_tm_blazekick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_blazekick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_blazekick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_blazekick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_blazekick_from_smelting_tm_blazekick"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_behemothbash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_behemothbash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_behemothbash_from_smelting_egg_behemothbash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_behemothbash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_behemothbash_from_smelting_egg_behemothbash"
+    ]
+  }
+}

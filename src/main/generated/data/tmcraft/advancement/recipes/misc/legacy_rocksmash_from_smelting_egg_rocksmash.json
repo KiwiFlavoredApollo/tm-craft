@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_rocksmash": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_rocksmash"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_rocksmash_from_smelting_egg_rocksmash"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_rocksmash"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_rocksmash_from_smelting_egg_rocksmash"
+    ]
+  }
+}

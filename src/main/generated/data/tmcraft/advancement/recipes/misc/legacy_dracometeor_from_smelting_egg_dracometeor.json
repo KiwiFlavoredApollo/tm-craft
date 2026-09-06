@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_dracometeor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_dracometeor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_dracometeor_from_smelting_egg_dracometeor"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_dracometeor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_dracometeor_from_smelting_egg_dracometeor"
+    ]
+  }
+}

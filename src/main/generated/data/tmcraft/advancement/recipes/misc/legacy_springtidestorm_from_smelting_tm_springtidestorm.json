@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_springtidestorm_from_smelting_tm_springtidestorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_springtidestorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_springtidestorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_springtidestorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_springtidestorm_from_smelting_tm_springtidestorm"
+    ]
+  }
+}

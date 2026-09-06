@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_reversal_from_smelting_tm_reversal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_reversal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_reversal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_reversal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_reversal_from_smelting_tm_reversal"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_punishment": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_punishment"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_punishment_from_smelting_egg_punishment"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_punishment"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_punishment_from_smelting_egg_punishment"
+    ]
+  }
+}

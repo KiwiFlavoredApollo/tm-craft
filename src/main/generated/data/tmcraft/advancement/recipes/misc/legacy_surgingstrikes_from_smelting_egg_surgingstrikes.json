@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_surgingstrikes": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_surgingstrikes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_surgingstrikes_from_smelting_egg_surgingstrikes"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_surgingstrikes"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_surgingstrikes_from_smelting_egg_surgingstrikes"
+    ]
+  }
+}

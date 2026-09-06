@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sandstorm_from_smelting_tutor_sandstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_sandstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_sandstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_sandstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sandstorm_from_smelting_tutor_sandstorm"
+    ]
+  }
+}

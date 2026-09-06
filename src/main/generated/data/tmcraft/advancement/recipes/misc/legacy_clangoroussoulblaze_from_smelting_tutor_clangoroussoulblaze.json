@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_clangoroussoulblaze_from_smelting_tutor_clangoroussoulblaze"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_clangoroussoulblaze": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_clangoroussoulblaze"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_clangoroussoulblaze"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_clangoroussoulblaze_from_smelting_tutor_clangoroussoulblaze"
+    ]
+  }
+}

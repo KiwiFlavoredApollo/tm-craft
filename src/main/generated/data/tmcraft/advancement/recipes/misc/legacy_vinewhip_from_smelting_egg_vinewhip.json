@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_vinewhip": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_vinewhip"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_vinewhip_from_smelting_egg_vinewhip"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_vinewhip"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_vinewhip_from_smelting_egg_vinewhip"
+    ]
+  }
+}

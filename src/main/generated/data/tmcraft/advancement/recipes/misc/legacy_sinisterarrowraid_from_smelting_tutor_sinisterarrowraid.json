@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sinisterarrowraid_from_smelting_tutor_sinisterarrowraid"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_sinisterarrowraid": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_sinisterarrowraid"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_sinisterarrowraid"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sinisterarrowraid_from_smelting_tutor_sinisterarrowraid"
+    ]
+  }
+}

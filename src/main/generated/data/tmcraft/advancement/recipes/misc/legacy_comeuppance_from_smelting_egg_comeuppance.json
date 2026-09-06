@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_comeuppance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_comeuppance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_comeuppance_from_smelting_egg_comeuppance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_comeuppance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_comeuppance_from_smelting_egg_comeuppance"
+    ]
+  }
+}

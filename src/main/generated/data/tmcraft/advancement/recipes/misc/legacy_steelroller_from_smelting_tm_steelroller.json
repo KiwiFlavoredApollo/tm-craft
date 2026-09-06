@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_steelroller_from_smelting_tm_steelroller"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_steelroller": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_steelroller"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_steelroller"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_steelroller_from_smelting_tm_steelroller"
+    ]
+  }
+}

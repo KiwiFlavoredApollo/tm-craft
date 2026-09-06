@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_imprison": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_imprison"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_imprison_from_smelting_egg_imprison"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_imprison"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_imprison_from_smelting_egg_imprison"
+    ]
+  }
+}

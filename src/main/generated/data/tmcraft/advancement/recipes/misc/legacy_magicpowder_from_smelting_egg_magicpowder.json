@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_magicpowder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_magicpowder"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_magicpowder_from_smelting_egg_magicpowder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_magicpowder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_magicpowder_from_smelting_egg_magicpowder"
+    ]
+  }
+}

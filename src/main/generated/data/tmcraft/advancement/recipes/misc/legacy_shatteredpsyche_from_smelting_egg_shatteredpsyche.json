@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_shatteredpsyche": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_shatteredpsyche"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_shatteredpsyche_from_smelting_egg_shatteredpsyche"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_shatteredpsyche"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_shatteredpsyche_from_smelting_egg_shatteredpsyche"
+    ]
+  }
+}

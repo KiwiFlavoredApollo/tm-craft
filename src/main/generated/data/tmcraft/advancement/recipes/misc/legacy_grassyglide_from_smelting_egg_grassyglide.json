@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_grassyglide": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_grassyglide"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_grassyglide_from_smelting_egg_grassyglide"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_grassyglide"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_grassyglide_from_smelting_egg_grassyglide"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hail_from_smelting_tm_hail"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_hail": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_hail"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_hail"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hail_from_smelting_tm_hail"
+    ]
+  }
+}

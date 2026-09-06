@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_feintattack_from_smelting_tutor_feintattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_feintattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_feintattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_feintattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_feintattack_from_smelting_tutor_feintattack"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_supersonic_from_smelting_tm_supersonic"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_supersonic": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_supersonic"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_supersonic"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_supersonic_from_smelting_tm_supersonic"
+    ]
+  }
+}

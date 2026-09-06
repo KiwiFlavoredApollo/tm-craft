@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_obstruct_from_smelting_tm_obstruct"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_obstruct": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_obstruct"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_obstruct"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_obstruct_from_smelting_tm_obstruct"
+    ]
+  }
+}

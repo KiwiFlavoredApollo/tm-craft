@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxoneblow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxoneblow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxoneblow_from_smelting_egg_gmaxoneblow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxoneblow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxoneblow_from_smelting_egg_gmaxoneblow"
+    ]
+  }
+}

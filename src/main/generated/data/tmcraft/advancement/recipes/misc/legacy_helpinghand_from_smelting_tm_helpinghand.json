@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_helpinghand_from_smelting_tm_helpinghand"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_helpinghand": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_helpinghand"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_helpinghand"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_helpinghand_from_smelting_tm_helpinghand"
+    ]
+  }
+}

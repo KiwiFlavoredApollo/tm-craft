@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_lightofruin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_lightofruin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_lightofruin_from_smelting_egg_lightofruin"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_lightofruin"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_lightofruin_from_smelting_egg_lightofruin"
+    ]
+  }
+}

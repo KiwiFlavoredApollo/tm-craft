@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mindreader_from_smelting_tm_mindreader"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_mindreader": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_mindreader"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_mindreader"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mindreader_from_smelting_tm_mindreader"
+    ]
+  }
+}

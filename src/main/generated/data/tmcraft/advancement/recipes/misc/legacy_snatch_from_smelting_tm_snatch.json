@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_snatch_from_smelting_tm_snatch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_snatch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_snatch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_snatch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_snatch_from_smelting_tm_snatch"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_acupressure": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_acupressure"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_acupressure_from_smelting_egg_acupressure"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_acupressure"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_acupressure_from_smelting_egg_acupressure"
+    ]
+  }
+}

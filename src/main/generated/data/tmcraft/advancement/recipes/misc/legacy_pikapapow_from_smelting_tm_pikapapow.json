@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_pikapapow_from_smelting_tm_pikapapow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_pikapapow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_pikapapow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_pikapapow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_pikapapow_from_smelting_tm_pikapapow"
+    ]
+  }
+}

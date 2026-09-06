@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_furycutter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_furycutter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_furycutter_from_smelting_egg_furycutter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_furycutter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_furycutter_from_smelting_egg_furycutter"
+    ]
+  }
+}

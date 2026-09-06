@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_foulplay_from_smelting_tutor_foulplay"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_foulplay": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_foulplay"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_foulplay"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_foulplay_from_smelting_tutor_foulplay"
+    ]
+  }
+}

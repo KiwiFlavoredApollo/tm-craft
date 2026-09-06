@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_aquaring_from_smelting_tutor_aquaring"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_aquaring": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_aquaring"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_aquaring"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_aquaring_from_smelting_tutor_aquaring"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_axekick_from_smelting_tm_axekick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_axekick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_axekick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_axekick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_axekick_from_smelting_tm_axekick"
+    ]
+  }
+}

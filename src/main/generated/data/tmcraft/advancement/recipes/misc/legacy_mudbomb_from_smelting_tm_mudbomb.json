@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mudbomb_from_smelting_tm_mudbomb"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_mudbomb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_mudbomb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_mudbomb"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mudbomb_from_smelting_tm_mudbomb"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_morningsun": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_morningsun"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_morningsun_from_smelting_egg_morningsun"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_morningsun"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_morningsun_from_smelting_egg_morningsun"
+    ]
+  }
+}

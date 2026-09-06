@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_rockslide_from_smelting_tm_rockslide"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_rockslide": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_rockslide"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_rockslide"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_rockslide_from_smelting_tm_rockslide"
+    ]
+  }
+}

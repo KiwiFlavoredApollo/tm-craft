@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_takedown": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_takedown"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_takedown_from_smelting_egg_takedown"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_takedown"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_takedown_from_smelting_egg_takedown"
+    ]
+  }
+}

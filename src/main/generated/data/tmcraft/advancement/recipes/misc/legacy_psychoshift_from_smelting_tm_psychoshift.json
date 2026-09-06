@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_psychoshift_from_smelting_tm_psychoshift"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_psychoshift": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_psychoshift"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_psychoshift"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_psychoshift_from_smelting_tm_psychoshift"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_headbutt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_headbutt"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_headbutt_from_smelting_egg_headbutt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_headbutt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_headbutt_from_smelting_egg_headbutt"
+    ]
+  }
+}

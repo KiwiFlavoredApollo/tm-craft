@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_highhorsepower_from_smelting_tm_highhorsepower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_highhorsepower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_highhorsepower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_highhorsepower"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_highhorsepower_from_smelting_tm_highhorsepower"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_ragingbull_from_smelting_tutor_ragingbull"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_ragingbull": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_ragingbull"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_ragingbull"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_ragingbull_from_smelting_tutor_ragingbull"
+    ]
+  }
+}

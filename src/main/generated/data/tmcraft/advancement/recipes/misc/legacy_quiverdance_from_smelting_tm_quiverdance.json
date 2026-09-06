@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_quiverdance_from_smelting_tm_quiverdance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_quiverdance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_quiverdance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_quiverdance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_quiverdance_from_smelting_tm_quiverdance"
+    ]
+  }
+}

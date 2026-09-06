@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_waterspout": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_waterspout"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_waterspout_from_smelting_egg_waterspout"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_waterspout"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_waterspout_from_smelting_egg_waterspout"
+    ]
+  }
+}

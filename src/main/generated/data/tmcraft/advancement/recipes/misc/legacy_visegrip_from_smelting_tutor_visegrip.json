@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_visegrip_from_smelting_tutor_visegrip"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_visegrip": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_visegrip"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_visegrip"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_visegrip_from_smelting_tutor_visegrip"
+    ]
+  }
+}

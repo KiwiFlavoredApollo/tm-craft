@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_chloroblast_from_smelting_tutor_chloroblast"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_chloroblast": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_chloroblast"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_chloroblast"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_chloroblast_from_smelting_tutor_chloroblast"
+    ]
+  }
+}

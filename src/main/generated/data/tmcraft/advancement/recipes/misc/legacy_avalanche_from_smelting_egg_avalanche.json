@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_avalanche": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_avalanche"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_avalanche_from_smelting_egg_avalanche"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_avalanche"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_avalanche_from_smelting_egg_avalanche"
+    ]
+  }
+}

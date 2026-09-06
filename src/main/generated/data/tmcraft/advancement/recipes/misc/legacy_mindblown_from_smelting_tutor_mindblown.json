@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_mindblown_from_smelting_tutor_mindblown"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_mindblown": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_mindblown"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_mindblown"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_mindblown_from_smelting_tutor_mindblown"
+    ]
+  }
+}

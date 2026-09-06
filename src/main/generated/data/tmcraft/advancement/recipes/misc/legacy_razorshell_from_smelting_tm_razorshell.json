@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_razorshell_from_smelting_tm_razorshell"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_razorshell": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_razorshell"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_razorshell"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_razorshell_from_smelting_tm_razorshell"
+    ]
+  }
+}

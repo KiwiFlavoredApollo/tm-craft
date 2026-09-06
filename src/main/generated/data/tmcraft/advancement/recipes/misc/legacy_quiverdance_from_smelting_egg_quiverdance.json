@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_quiverdance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_quiverdance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_quiverdance_from_smelting_egg_quiverdance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_quiverdance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_quiverdance_from_smelting_egg_quiverdance"
+    ]
+  }
+}

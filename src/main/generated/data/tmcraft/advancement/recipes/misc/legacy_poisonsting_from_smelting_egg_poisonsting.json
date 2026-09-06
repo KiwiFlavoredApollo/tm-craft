@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_poisonsting": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_poisonsting"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_poisonsting_from_smelting_egg_poisonsting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_poisonsting"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_poisonsting_from_smelting_egg_poisonsting"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_spore_from_smelting_tm_spore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_spore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_spore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_spore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_spore_from_smelting_tm_spore"
+    ]
+  }
+}

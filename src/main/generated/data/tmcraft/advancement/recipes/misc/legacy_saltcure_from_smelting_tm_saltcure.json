@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_saltcure_from_smelting_tm_saltcure"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_saltcure": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_saltcure"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_saltcure"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_saltcure_from_smelting_tm_saltcure"
+    ]
+  }
+}

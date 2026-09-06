@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_precipiceblades": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_precipiceblades"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_precipiceblades_from_smelting_egg_precipiceblades"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_precipiceblades"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_precipiceblades_from_smelting_egg_precipiceblades"
+    ]
+  }
+}

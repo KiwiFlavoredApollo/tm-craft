@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_smackdown_from_smelting_tutor_smackdown"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_smackdown": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_smackdown"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_smackdown"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_smackdown_from_smelting_tutor_smackdown"
+    ]
+  }
+}

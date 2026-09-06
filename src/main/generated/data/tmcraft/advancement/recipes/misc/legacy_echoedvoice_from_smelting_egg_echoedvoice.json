@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_echoedvoice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_echoedvoice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_echoedvoice_from_smelting_egg_echoedvoice"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_echoedvoice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_echoedvoice_from_smelting_egg_echoedvoice"
+    ]
+  }
+}

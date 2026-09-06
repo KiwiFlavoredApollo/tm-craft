@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_clangingscales_from_smelting_tm_clangingscales"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_clangingscales": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_clangingscales"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_clangingscales"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_clangingscales_from_smelting_tm_clangingscales"
+    ]
+  }
+}

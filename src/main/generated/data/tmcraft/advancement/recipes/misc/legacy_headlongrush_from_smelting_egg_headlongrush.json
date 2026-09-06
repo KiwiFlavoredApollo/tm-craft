@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_headlongrush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_headlongrush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_headlongrush_from_smelting_egg_headlongrush"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_headlongrush"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_headlongrush_from_smelting_egg_headlongrush"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_cosmicpower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_cosmicpower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_cosmicpower_from_smelting_egg_cosmicpower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_cosmicpower"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_cosmicpower_from_smelting_egg_cosmicpower"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flyingpress_from_smelting_tutor_flyingpress"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_flyingpress": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_flyingpress"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_flyingpress"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flyingpress_from_smelting_tutor_flyingpress"
+    ]
+  }
+}

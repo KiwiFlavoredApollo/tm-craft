@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hornattack_from_smelting_tutor_hornattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_hornattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_hornattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_hornattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hornattack_from_smelting_tutor_hornattack"
+    ]
+  }
+}

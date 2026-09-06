@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_skyattack_from_smelting_tm_skyattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_skyattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_skyattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_skyattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_skyattack_from_smelting_tm_skyattack"
+    ]
+  }
+}

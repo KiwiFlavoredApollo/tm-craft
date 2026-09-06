@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_ominouswind_from_smelting_tutor_ominouswind"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_ominouswind": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_ominouswind"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_ominouswind"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_ominouswind_from_smelting_tutor_ominouswind"
+    ]
+  }
+}

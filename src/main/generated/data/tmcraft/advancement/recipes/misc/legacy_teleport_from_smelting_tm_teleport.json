@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_teleport_from_smelting_tm_teleport"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_teleport": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_teleport"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_teleport"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_teleport_from_smelting_tm_teleport"
+    ]
+  }
+}

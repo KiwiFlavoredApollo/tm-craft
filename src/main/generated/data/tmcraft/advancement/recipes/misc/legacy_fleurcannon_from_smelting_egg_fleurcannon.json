@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_fleurcannon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_fleurcannon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_fleurcannon_from_smelting_egg_fleurcannon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_fleurcannon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_fleurcannon_from_smelting_egg_fleurcannon"
+    ]
+  }
+}

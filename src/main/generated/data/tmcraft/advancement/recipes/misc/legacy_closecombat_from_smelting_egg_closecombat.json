@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_closecombat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_closecombat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_closecombat_from_smelting_egg_closecombat"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_closecombat"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_closecombat_from_smelting_egg_closecombat"
+    ]
+  }
+}

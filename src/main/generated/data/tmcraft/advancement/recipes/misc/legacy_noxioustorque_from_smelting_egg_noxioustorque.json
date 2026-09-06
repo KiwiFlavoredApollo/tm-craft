@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_noxioustorque": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_noxioustorque"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_noxioustorque_from_smelting_egg_noxioustorque"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_noxioustorque"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_noxioustorque_from_smelting_egg_noxioustorque"
+    ]
+  }
+}

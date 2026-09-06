@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_hydrocannon_from_smelting_tutor_hydrocannon"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_hydrocannon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_hydrocannon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_hydrocannon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_hydrocannon_from_smelting_tutor_hydrocannon"
+    ]
+  }
+}

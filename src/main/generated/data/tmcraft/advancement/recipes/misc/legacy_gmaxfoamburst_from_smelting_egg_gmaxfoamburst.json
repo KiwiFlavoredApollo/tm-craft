@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_gmaxfoamburst": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_gmaxfoamburst"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_gmaxfoamburst_from_smelting_egg_gmaxfoamburst"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_gmaxfoamburst"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_gmaxfoamburst_from_smelting_egg_gmaxfoamburst"
+    ]
+  }
+}

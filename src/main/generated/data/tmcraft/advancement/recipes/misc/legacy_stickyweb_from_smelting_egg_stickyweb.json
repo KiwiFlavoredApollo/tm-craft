@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_stickyweb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_stickyweb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_stickyweb_from_smelting_egg_stickyweb"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_stickyweb"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_stickyweb_from_smelting_egg_stickyweb"
+    ]
+  }
+}

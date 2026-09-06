@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_drumbeating": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_drumbeating"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_drumbeating_from_smelting_egg_drumbeating"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_drumbeating"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_drumbeating_from_smelting_egg_drumbeating"
+    ]
+  }
+}

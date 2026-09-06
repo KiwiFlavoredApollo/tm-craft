@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_teatime": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_teatime"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_teatime_from_smelting_egg_teatime"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_teatime"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_teatime_from_smelting_egg_teatime"
+    ]
+  }
+}

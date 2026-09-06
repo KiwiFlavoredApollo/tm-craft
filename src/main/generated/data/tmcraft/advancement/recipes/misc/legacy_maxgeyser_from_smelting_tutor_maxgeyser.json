@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_maxgeyser_from_smelting_tutor_maxgeyser"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_maxgeyser": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_maxgeyser"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_maxgeyser"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_maxgeyser_from_smelting_tutor_maxgeyser"
+    ]
+  }
+}

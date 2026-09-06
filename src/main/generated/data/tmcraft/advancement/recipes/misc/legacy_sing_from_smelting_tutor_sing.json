@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_sing_from_smelting_tutor_sing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_sing": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_sing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_sing"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_sing_from_smelting_tutor_sing"
+    ]
+  }
+}

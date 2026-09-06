@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_dragonrage_from_smelting_tm_dragonrage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_dragonrage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_dragonrage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_dragonrage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_dragonrage_from_smelting_tm_dragonrage"
+    ]
+  }
+}

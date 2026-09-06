@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_dragonenergy_from_smelting_tm_dragonenergy"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_dragonenergy": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_dragonenergy"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_dragonenergy"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_dragonenergy_from_smelting_tm_dragonenergy"
+    ]
+  }
+}

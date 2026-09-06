@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_leafstorm_from_smelting_tm_leafstorm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_leafstorm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_leafstorm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_leafstorm"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_leafstorm_from_smelting_tm_leafstorm"
+    ]
+  }
+}

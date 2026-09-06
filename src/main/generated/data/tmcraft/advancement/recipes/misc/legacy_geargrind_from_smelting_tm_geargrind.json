@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_geargrind_from_smelting_tm_geargrind"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_geargrind": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_geargrind"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_geargrind"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_geargrind_from_smelting_tm_geargrind"
+    ]
+  }
+}

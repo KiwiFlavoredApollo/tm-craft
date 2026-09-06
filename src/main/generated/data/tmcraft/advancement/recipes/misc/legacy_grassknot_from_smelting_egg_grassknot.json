@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_grassknot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_grassknot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_grassknot_from_smelting_egg_grassknot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_grassknot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_grassknot_from_smelting_egg_grassknot"
+    ]
+  }
+}

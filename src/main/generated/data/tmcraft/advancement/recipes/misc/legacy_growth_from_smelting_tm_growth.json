@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_growth_from_smelting_tm_growth"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_growth": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_growth"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_growth"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_growth_from_smelting_tm_growth"
+    ]
+  }
+}

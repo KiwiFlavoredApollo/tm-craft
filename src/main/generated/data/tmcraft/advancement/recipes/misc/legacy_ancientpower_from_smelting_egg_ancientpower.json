@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_ancientpower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_ancientpower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_ancientpower_from_smelting_egg_ancientpower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_ancientpower"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_ancientpower_from_smelting_egg_ancientpower"
+    ]
+  }
+}

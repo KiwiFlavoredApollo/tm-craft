@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_overdrive_from_smelting_tm_overdrive"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_overdrive": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_overdrive"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_overdrive"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_overdrive_from_smelting_tm_overdrive"
+    ]
+  }
+}

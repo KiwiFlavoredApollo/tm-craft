@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_burnup": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_burnup"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_burnup_from_smelting_egg_burnup"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_burnup"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_burnup_from_smelting_egg_burnup"
+    ]
+  }
+}

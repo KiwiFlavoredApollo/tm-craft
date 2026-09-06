@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_raindance_from_smelting_tutor_raindance"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_raindance": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_raindance"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_raindance"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_raindance_from_smelting_tutor_raindance"
+    ]
+  }
+}

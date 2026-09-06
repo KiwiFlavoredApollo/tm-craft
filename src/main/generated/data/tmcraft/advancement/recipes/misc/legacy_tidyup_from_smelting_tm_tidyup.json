@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_tidyup_from_smelting_tm_tidyup"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_tidyup": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_tidyup"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_tidyup"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_tidyup_from_smelting_tm_tidyup"
+    ]
+  }
+}

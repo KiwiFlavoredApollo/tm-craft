@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_firepunch_from_smelting_tm_firepunch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_firepunch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_firepunch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_firepunch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_firepunch_from_smelting_tm_firepunch"
+    ]
+  }
+}

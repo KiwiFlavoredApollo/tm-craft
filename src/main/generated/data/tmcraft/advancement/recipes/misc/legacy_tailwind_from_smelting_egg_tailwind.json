@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_tailwind": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_tailwind"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_tailwind_from_smelting_egg_tailwind"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_tailwind"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_tailwind_from_smelting_egg_tailwind"
+    ]
+  }
+}

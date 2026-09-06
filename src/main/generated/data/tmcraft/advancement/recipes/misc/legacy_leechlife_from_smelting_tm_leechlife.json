@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_leechlife_from_smelting_tm_leechlife"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_leechlife": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_leechlife"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_leechlife"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_leechlife_from_smelting_tm_leechlife"
+    ]
+  }
+}

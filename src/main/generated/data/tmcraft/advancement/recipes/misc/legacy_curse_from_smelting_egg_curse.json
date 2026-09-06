@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_curse": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_curse"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_curse_from_smelting_egg_curse"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_curse"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_curse_from_smelting_egg_curse"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_flowertrick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_flowertrick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_flowertrick_from_smelting_egg_flowertrick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_flowertrick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_flowertrick_from_smelting_egg_flowertrick"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_toxicspikes_from_smelting_tutor_toxicspikes"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tutor_toxicspikes": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tutor_toxicspikes"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tutor_toxicspikes"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_toxicspikes_from_smelting_tutor_toxicspikes"
+    ]
+  }
+}

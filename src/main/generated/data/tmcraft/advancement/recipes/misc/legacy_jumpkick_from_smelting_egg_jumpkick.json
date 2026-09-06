@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_jumpkick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_jumpkick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_jumpkick_from_smelting_egg_jumpkick"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_jumpkick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_jumpkick_from_smelting_egg_jumpkick"
+    ]
+  }
+}

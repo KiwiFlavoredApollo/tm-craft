@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_selfdestruct": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_selfdestruct"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_selfdestruct_from_smelting_egg_selfdestruct"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_selfdestruct"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_selfdestruct_from_smelting_egg_selfdestruct"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_quickattack_from_smelting_tm_quickattack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_quickattack": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_quickattack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_quickattack"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_quickattack_from_smelting_tm_quickattack"
+    ]
+  }
+}

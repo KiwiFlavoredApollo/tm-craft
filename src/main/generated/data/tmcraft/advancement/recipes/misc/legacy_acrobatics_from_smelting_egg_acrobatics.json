@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_acrobatics": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_acrobatics"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_acrobatics_from_smelting_egg_acrobatics"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_acrobatics"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_acrobatics_from_smelting_egg_acrobatics"
+    ]
+  }
+}

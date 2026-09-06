@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_freezyfrost_from_smelting_tm_freezyfrost"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_freezyfrost": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_freezyfrost"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_freezyfrost"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_freezyfrost_from_smelting_tm_freezyfrost"
+    ]
+  }
+}

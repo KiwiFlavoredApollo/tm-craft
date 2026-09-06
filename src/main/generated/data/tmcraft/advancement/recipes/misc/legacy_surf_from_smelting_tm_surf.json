@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_surf_from_smelting_tm_surf"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_surf": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_surf"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_surf"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_surf_from_smelting_tm_surf"
+    ]
+  }
+}

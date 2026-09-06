@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_pursuit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_pursuit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_pursuit_from_smelting_egg_pursuit"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_pursuit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_pursuit_from_smelting_egg_pursuit"
+    ]
+  }
+}

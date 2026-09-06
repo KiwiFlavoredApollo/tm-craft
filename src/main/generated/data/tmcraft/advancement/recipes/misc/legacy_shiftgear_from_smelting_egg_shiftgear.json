@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_shiftgear": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_shiftgear"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_shiftgear_from_smelting_egg_shiftgear"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_shiftgear"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_shiftgear_from_smelting_egg_shiftgear"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_facade_from_smelting_tm_facade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_facade": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_facade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_facade"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_facade_from_smelting_tm_facade"
+    ]
+  }
+}

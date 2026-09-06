@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_egg_psyblade": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:egg_psyblade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_psyblade_from_smelting_egg_psyblade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_egg_psyblade"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_psyblade_from_smelting_egg_psyblade"
+    ]
+  }
+}

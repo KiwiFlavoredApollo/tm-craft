@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_dragonpulse_from_smelting_tm_dragonpulse"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_dragonpulse": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_dragonpulse"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_dragonpulse"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_dragonpulse_from_smelting_tm_dragonpulse"
+    ]
+  }
+}

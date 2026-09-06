@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tmcraft:legacy_storedpower_from_smelting_tm_storedpower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tm_storedpower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tmcraft:tm_storedpower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tm_storedpower"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tmcraft:legacy_storedpower_from_smelting_tm_storedpower"
+    ]
+  }
+}
