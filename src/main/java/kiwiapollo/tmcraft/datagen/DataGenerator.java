@@ -6,6 +6,7 @@ import kiwiapollo.tmcraft.item.misc.BlankBookItem;
 import kiwiapollo.tmcraft.item.misc.BlankDiscItem;
 import kiwiapollo.tmcraft.item.misc.BlankEggItem;
 import kiwiapollo.tmcraft.item.misc.BlankStarItem;
+import kiwiapollo.tmcraft.item.specialmove.SpecialMoveItem;
 import kiwiapollo.tmcraft.item.starmove.StarMoveItem;
 import kiwiapollo.tmcraft.item.tmmove.TMMoveItem;
 import kiwiapollo.tmcraft.item.tutormove.TutorMoveItem;
@@ -69,6 +70,7 @@ public class DataGenerator implements DataGeneratorEntrypoint {
             EggMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.EGG_MOVES)::add);
             TutorMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.TUTOR_MOVES)::add);
             LegacyMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.LEGACY_MOVES)::add);
+            SpecialMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.SPECIAL_MOVES)::add);
             StarMoveItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.STAR_MOVES)::add);
 
             BlankDiscItem.getAll().forEach(getOrCreateTagBuilder(ModTagRegistry.BLANK_DISCS)::add);
