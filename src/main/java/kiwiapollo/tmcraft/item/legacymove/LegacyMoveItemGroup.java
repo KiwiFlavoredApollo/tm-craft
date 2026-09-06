@@ -14,7 +14,7 @@ import net.minecraft.util.Identifier;
 
 public class LegacyMoveItemGroup {
     public static final ItemGroup ITEM_GROUP = FabricItemGroup.builder()
-            .icon(() -> new ItemStack(BlankStarItem.GOLD_BLANK_STAR))
+            .icon(() -> new ItemStack(LegacyMoveItem.LEGACY_ABSORB))
             .displayName(Text.translatable("item_group.tmcraft.legacy_move"))
             .build();
 
