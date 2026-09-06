@@ -4,6 +4,7 @@
     "item_group.tmcraft.egg_move": "교배기술",
     "item_group.tmcraft.tutor_move": "가르침기술",
     "item_group.tmcraft.legacy_move": "레거시기술",
+    "item_group.tmcraft.special_move": "스페셜기술",
     "item_group.tmcraft.star_move": "별기술",
 
     "tag.item.tmcraft.blank_discs": "빈 디스크",
@@ -15,6 +16,7 @@
     "tag.item.tmcraft.egg_moves": "교배기술",
     "tag.item.tmcraft.tutor_moves": "가르침기술",
     "tag.item.tmcraft.legacy_moves": "레거시기술",
+    "tag.item.tmcraft.special_moves": "스페셜기술",
     "tag.item.tmcraft.star_moves": "별기술",
 
     "block.tmcraft.move_tutor_table": "기술작업대",
@@ -77,5 +79,6 @@
     "item.tmcraft.egg_move_item": "EGG-%1$d: %2$s",
     "item.tmcraft.tutor_move_item": "TUTOR-%1$d: %2$s",
     "item.tmcraft.legacy_move_item": "LEGACY-%1$d: %2$s",
+    "item.tmcraft.special_move_item": "SPECIAL-%1$d: %2$s",
     "item.tmcraft.star_move_item": "STAR-%1$d: %2$s"
 }
