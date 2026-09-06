@@ -14,6 +14,7 @@
     "tag.item.tmcraft.tm_moves": "Capacités Techniques",
     "tag.item.tmcraft.egg_moves": "Capacités Œufs",
     "tag.item.tmcraft.tutor_moves": "Donneur de Capacités",
+    "tag.item.tmcraft.legacy_moves": "Capacités Héritées",
     "tag.item.tmcraft.star_moves": "Capacités Étoiles",
 
     "block.tmcraft.move_tutor_table": "Table du Donneur de Capacités",
