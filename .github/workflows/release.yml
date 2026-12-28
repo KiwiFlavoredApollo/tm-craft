@@ -100,7 +100,7 @@ jobs:
 
           curl -s -X POST "$MODRINTH_API_URL/v2/version" \
             -H "Authorization: $MODRINTH_TOKEN" \
-            -F "data={\"project_id\":\"$MODRINTH_PROJECT_ID\",\"name\":\"$MOD_NAME $VERSION\",\"version_number\":\"$VERSION\",\"changelog\":$ESCAPED_CHANGELOG,\"game_versions\":[\"$MINECRAFT_VERSION\"],\"loaders\":[\"$MOD_LOADER\"],\"version_type\":\"$MOD_VERSION_TYPE\",\"featured\":true,\"environment\":\"$MOD_ENVIRONMENT\",\"dependencies\":[{\"project_id\":\"$COBBLEMON_PROJECT_ID\",\"version_id\":\"$COBBLEMON_VERSION_ID\",\"dependency_type\":\"required\"}]};type=application/json" \
+            -F "data={\"project_id\":\"$MODRINTH_PROJECT_ID\",\"name\":\"$MOD_NAME $VERSION\",\"version_number\":\"$VERSION\",\"changelog\":$ESCAPED_CHANGELOG,\"game_versions\":[\"$MINECRAFT_VERSION\"],\"loaders\":[\"$MOD_LOADER\"],\"version_type\":\"$MOD_VERSION_TYPE\",\"featured\":true,\"environment\":\"$MOD_ENVIRONMENT\",\"file_parts\":[\"file\"],\"dependencies\":[{\"project_id\":\"$COBBLEMON_PROJECT_ID\",\"version_id\":\"$COBBLEMON_VERSION_ID\",\"dependency_type\":\"required\"}]};type=application/json" \
             -F "file=@$ARTIFACT" \
             -o response.json \
             -w "\nHTTP Status: %{http_code}\n"
