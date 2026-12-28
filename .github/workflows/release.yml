@@ -30,7 +30,7 @@ env:
   COBBLEMON_PROJECT_ID: MdwFAVRL
 
   # Dependency: Cobblemon version ID (find on the specific version page URL)
-  COBBLEMON_VERSION_ID: EVozVxCq
+  COBBLEMON_VERSION_ID: PdOzYHKU
 # ============================================================
 
 jobs:
