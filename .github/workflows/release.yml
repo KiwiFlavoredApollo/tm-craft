@@ -83,11 +83,11 @@ jobs:
       - name: publish to modrinth
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          CHANGELOG: ${{ github.event.release.body }}
         run: |
           VERSION="${{ steps.meta.outputs.version }}"
           MINECRAFT_VERSION="${{ steps.meta.outputs.minecraft_version }}"
           ARTIFACT="${{ steps.meta.outputs.artifact }}"
-          CHANGELOG="${{ github.event.release.body }}"
 
           # Fallback changelog if release body is empty
           if [ -z "$CHANGELOG" ]; then
