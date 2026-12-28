@@ -1,0 +1,114 @@
+name: release
+
+on:
+  release:
+    types: [published]
+
+# ============================================================
+# CONFIGURATION - Edit these values to customize the release
+# ============================================================
+env:
+  # Modrinth API endpoint (use staging for testing, production for live)
+  MODRINTH_API_URL: https://api.modrinth.com
+
+  # Your Modrinth project ID (copy from your Modrinth project page via ⋮ → Copy ID)
+  MODRINTH_PROJECT_ID: HU6mkUZs
+
+  # Display name of the mod on Modrinth
+  MOD_NAME: TMCraft
+
+  # Mod loader (fabric, forge, neoforge, quilt, etc.)
+  MOD_LOADER: fabric
+
+  # Release channel (release, beta, alpha)
+  MOD_VERSION_TYPE: release
+
+  # Environment (client_and_server, client_only, server_only, etc.)
+  MOD_ENVIRONMENT: client_and_server
+
+  # Dependency: Cobblemon project ID on Modrinth
+  COBBLEMON_PROJECT_ID: MdwFAVRL
+
+  # Dependency: Cobblemon version ID (find on the specific version page URL)
+  COBBLEMON_VERSION_ID: EVozVxCq
+# ============================================================
+
+jobs:
+  publish:
+    name: Publish to Modrinth
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v4
+
+      - name: setup jdk 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: 21
+          distribution: 'microsoft'
+
+      - name: make gradle wrapper executable
+        run: chmod +x ./gradlew
+
+      - name: build
+        run: ./gradlew build
+
+      - name: resolve version and metadata
+        id: meta
+        run: |
+          # Use release tag (strip leading 'v' if present)
+          TAG="${{ github.event.release.tag_name }}"
+          VERSION="${TAG#v}"
+
+          MINECRAFT_VERSION=$(grep '^minecraft_version=' gradle.properties | cut -d= -f2)
+          ARCHIVE_BASE=$(grep '^archives_base_name=' gradle.properties | cut -d= -f2)
+          ARTIFACT="build/libs/${ARCHIVE_BASE}-${VERSION}.jar"
+
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "minecraft_version=$MINECRAFT_VERSION" >> "$GITHUB_OUTPUT"
+          echo "artifact=$ARTIFACT" >> "$GITHUB_OUTPUT"
+
+          echo "Resolved version: $VERSION"
+          echo "Minecraft version: $MINECRAFT_VERSION"
+          echo "Artifact: $ARTIFACT"
+
+      - name: verify artifact exists
+        run: |
+          if [ ! -f "${{ steps.meta.outputs.artifact }}" ]; then
+            echo "::error::Artifact not found: ${{ steps.meta.outputs.artifact }}"
+            exit 1
+          fi
+          ls -lh "${{ steps.meta.outputs.artifact }}"
+
+      - name: publish to modrinth
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          MINECRAFT_VERSION="${{ steps.meta.outputs.minecraft_version }}"
+          ARTIFACT="${{ steps.meta.outputs.artifact }}"
+          CHANGELOG="${{ github.event.release.body }}"
+
+          # Fallback changelog if release body is empty
+          if [ -z "$CHANGELOG" ]; then
+            CHANGELOG="Release $VERSION"
+          fi
+
+          ESCAPED_CHANGELOG=$(echo "$CHANGELOG" | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))')
+
+          curl -s -X POST "$MODRINTH_API_URL/v2/version" \
+            -H "Authorization: $MODRINTH_TOKEN" \
+            -F "data={\"project_id\":\"$MODRINTH_PROJECT_ID\",\"name\":\"$MOD_NAME $VERSION\",\"version_number\":\"$VERSION\",\"changelog\":$ESCAPED_CHANGELOG,\"game_versions\":[\"$MINECRAFT_VERSION\"],\"loaders\":[\"$MOD_LOADER\"],\"version_type\":\"$MOD_VERSION_TYPE\",\"featured\":true,\"environment\":\"$MOD_ENVIRONMENT\",\"file_parts\":[\"file\"],\"dependencies\":[{\"project_id\":\"$COBBLEMON_PROJECT_ID\",\"version_id\":\"$COBBLEMON_VERSION_ID\",\"dependency_type\":\"required\"}]};type=application/json" \
+            -F "file=@$ARTIFACT" \
+            -o response.json \
+            -w "\nHTTP Status: %{http_code}\n"
+
+          echo "--- Response ---"
+          cat response.json | python3 -m json.tool 2>/dev/null || cat response.json
+
+          if grep -q '"error"' response.json; then
+            echo "::error::Modrinth API returned an error"
+            exit 1
+          fi
+
+          echo "Successfully published version $VERSION to Modrinth!"
