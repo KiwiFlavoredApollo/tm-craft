@@ -9,9 +9,7 @@ on:
 # ============================================================
 env:
   # Modrinth API endpoint (use staging for testing, production for live)
-  # Staging:    https://staging-api.modrinth.com
-  # Production: https://api.modrinth.com
-  MODRINTH_API_URL: https://staging-api.modrinth.com
+  MODRINTH_API_URL: https://api.modrinth.com
 
   # Your Modrinth project ID (copy from your Modrinth project page via ⋮ → Copy ID)
   MODRINTH_PROJECT_ID: HU6mkUZs
