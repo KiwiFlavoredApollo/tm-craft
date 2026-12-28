@@ -68,7 +68,7 @@ jobs:
 
           ESCAPED_CHANGELOG=$(echo "$CHANGELOG" | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))')
 
-          curl -s -X POST "https://api.modrinth.com/v3/version" \
+          curl -s -X POST "https://staging-api.modrinth.com/v2/version" \
             -H "Authorization: $MODRINTH_TOKEN" \
             -F "data={\"project_id\":\"$PROJECT_ID\",\"name\":\"TM Craft $VERSION\",\"version_number\":\"$VERSION\",\"changelog\":$ESCAPED_CHANGELOG,\"game_versions\":[\"$MC_VERSION\"],\"loaders\":[\"fabric\"],\"version_type\":\"release\",\"featured\":true,\"environment\":\"client_and_server\"};type=application/json" \
             -F "file=@$ARTIFACT" \
